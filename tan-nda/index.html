@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mutual NDA · Fourlite</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#FF4E10;--orange-soft:#FFE6DC;--black:#0b0b0e;--ink:#121216;--muted:#55555d;--paper:#ecece8;--card:#fff;--line:#d6d6d0;--ok:#127a3a;
+--sans:"Instrument Sans","Helvetica Neue",Arial,sans-serif;--mono:"DM Mono",ui-monospace,Menlo,monospace;--script:"Caveat",cursive}
+*{box-sizing:border-box}html,body{overflow-x:hidden}
+@media(max-width:480px){.doc{padding:22px 16px 30px}.wrap{padding:0 8px}.bar .msg{font-size:12.5px}}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:var(--black);color:#f4f4f2;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.bar .logo{font-weight:600;letter-spacing:.02em}
+.bar .logo b{color:var(--orange)}
+.bar .msg{flex:1;font-size:14px;color:#c4c4cc}
+.bar button{background:var(--orange);color:#fff;border:0;border-radius:6px;padding:10px 16px;font:600 14px var(--sans);cursor:pointer}
+.bar button[disabled]{opacity:.4;cursor:default}
+.progress{height:3px;background:#2b2b33;position:sticky;top:52px;z-index:20}
+.progress i{display:block;height:100%;width:0;background:var(--orange);transition:width .2s}
+.draft{background:#fff4d6;color:#7a5200;font:500 12px var(--mono);text-align:center;padding:6px 10px;letter-spacing:.04em}
+.wrap{max-width:760px;margin:20px auto 120px;padding:0 12px}
+.doc{overflow-wrap:break-word;min-width:0;background:var(--card);border:1px solid var(--line);box-shadow:0 2px 14px rgba(0,0,0,.06);padding:32px 26px 40px}
+.meta{font:12px var(--mono);color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:22px}
+h1{font-size:clamp(20px,5.4vw,26px);overflow-wrap:break-word;line-height:1.2;margin:0 0 18px}
+h2{font-size:16px;margin:26px 0 6px}
+.doc p,.doc li{font-size:15px}
+.doc ul{padding-left:20px}
+.sigs{display:grid;grid-template-columns:1fr;gap:18px;margin-top:34px;border-top:2px solid var(--ink);padding-top:18px}
+@media(min-width:640px){.sigs{grid-template-columns:1fr 1fr}}
+.sig h3{font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 8px}
+.sigbox{position:relative;height:92px;border-bottom:1.5px solid var(--ink);display:flex;align-items:flex-end;padding:0 4px 6px}
+.sigbox .ink{font:500 40px/1 var(--script);color:#1a2a8a}
+.sigbox img{max-height:80px}
+.sigline{font:12px var(--mono);color:var(--muted);margin-top:6px;min-height:34px}
+.tag{position:absolute;left:4px;bottom:10px;background:#ffd23f;color:#3a2a00;border:0;border-radius:4px;padding:10px 14px 10px 12px;font:600 14px var(--sans);cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18);animation:pulse 1.6s infinite}
+.tag:after{content:"";position:absolute;right:-10px;top:50%;margin-top:-10px;border:10px solid transparent;border-left-color:#ffd23f;border-right:0}
+@keyframes pulse{50%{transform:translateX(4px)}}
+.stamp{display:inline-block;font:500 11px var(--mono);color:var(--ok);border:1px solid var(--ok);border-radius:3px;padding:1px 6px;margin-top:4px}
+/* modal */
+.scrim{position:fixed;inset:0;background:rgba(11,11,14,.55);display:none;align-items:flex-end;justify-content:center;z-index:50}
+.scrim.on{display:flex}
+@media(min-width:640px){.scrim{align-items:center}}
+.modal{background:#fff;width:100%;max-width:520px;border-radius:14px 14px 0 0;padding:22px 20px 24px;max-height:92vh;overflow:auto}
+@media(min-width:640px){.modal{border-radius:12px}}
+.modal h2{margin:0 0 4px;font-size:20px}
+.modal .sub{color:var(--muted);font-size:14px;margin:0 0 16px}
+label.f{display:block;font:500 12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin:12px 0 4px}
+input[type=text],input[type=email]{width:100%;padding:12px;border:1px solid var(--line);border-radius:6px;font:16px var(--sans)}
+.tabs{display:flex;gap:6px;margin:16px 0 8px}
+.tabs button{flex:1;padding:9px;border:1px solid var(--line);background:#fafaf8;border-radius:6px;font:500 14px var(--sans);cursor:pointer}
+.tabs button.on{border-color:var(--ink);background:var(--ink);color:#fff}
+.preview .ph{font:14px var(--sans);color:#9a9aa2}
+.hint{font-size:12.5px;color:var(--muted);margin:6px 0 0}
+#sigText{margin-bottom:8px}
+.preview{height:96px;border:1px dashed var(--line);border-radius:6px;display:flex;align-items:center;justify-content:center;font:500 46px var(--script);color:#1a2a8a;overflow:hidden}
+canvas{width:100%;height:140px;border:1px dashed var(--line);border-radius:6px;touch-action:none;display:none;background:#fff}
+.clear{font:13px var(--sans);background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;padding:4px 0;display:none}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:#333;margin:16px 0;line-height:1.45}
+.consent input{margin-top:3px;width:18px;height:18px;accent-color:var(--orange)}
+.primary{width:100%;background:var(--orange);color:#fff;border:0;border-radius:8px;padding:14px;font:600 16px var(--sans);cursor:pointer}
+.primary[disabled]{opacity:.35;cursor:default}
+.ghost{width:100%;background:none;border:0;color:var(--muted);padding:12px;font:14px var(--sans);cursor:pointer}
+.otp{display:none}
+.err{color:#b3261e;font-size:13.5px;margin:8px 0;min-height:0}
+.foot{font:11px var(--mono);color:var(--muted);text-align:center;margin-top:14px;word-break:break-all}
+.otp .demo{font:12px var(--mono);background:#f3f3ef;padding:8px;border-radius:6px;color:var(--muted)}
+/* certificate */
+.cert{display:none;margin-top:20px;background:var(--black);color:#f4f4f2;border-radius:10px;padding:22px 20px}
+.cert h2{margin:0 0 4px;font-size:18px}
+.cert .ok{color:#6fe39a;font:500 13px var(--mono)}
+.cert dl{display:grid;grid-template-columns:120px 1fr;gap:8px 12px;font-size:13.5px;margin:16px 0}
+.cert dt{color:#a6a6af;font:12px var(--mono);padding-top:2px}
+.cert dd{margin:0;word-break:break-all}
+.cert dd.mono{font:12px var(--mono)}
+.cert .btn{display:inline-block;text-decoration:none;background:var(--orange);color:#fff;border:0;border-radius:6px;padding:12px 16px;font:600 15px var(--sans);cursor:pointer;margin-right:8px}
+.cert .note{font-size:12.5px;color:#a6a6af;margin-top:12px}
+@media print{.bar,.progress,.draft,.tag,.cert .btn,.scrim{display:none!important}body{background:#fff}.doc{border:0;box-shadow:none;padding:0}.cert{display:block!important;background:#fff;color:#000;border:1px solid #000;page-break-before:always}.cert dt,.cert .note{color:#444}.cert .ok{color:#127a3a}}
+</style>
+</head>
+<body>
+<div class="bar"><span class="logo">four<b>lite</b></span><span class="msg" id="barmsg">Please review and sign this document.</span><button id="next">Start</button></div>
+<div class="progress"><i id="prog"></i></div>
+<div class="draft" id="draft" style="display:none">DRAFT · not yet open for signature</div>
+
+<div class="wrap">
+  <article class="doc" id="doc">
+    <div class="meta"><span>Envelope <span id="env">FL-NDA-0001</span></span><span>Fourlite ↔ MuseInc</span><span>2 parties</span></div>
+    <div id="body"><!--NDA--></div>
+
+    <div class="sigs">
+      <div class="sig">
+        <h3>Signed for Fourlite</h3>
+        <div class="sigbox"><span class="ink" id="albInk" style="visibility:hidden">Albion Stapleton</span></div>
+        <div class="sigline">Albion Stapleton, for Fourlite<br><span id="albStamp">Awaiting signature</span></div>
+      </div>
+      <div class="sig" id="sigTan">
+        <h3>Signed for the Company</h3>
+        <div class="sigbox" id="tanBox"><button class="tag" id="signTag">Sign here</button></div>
+        <div class="sigline" id="tanLine">Tanishqa Kambli<br>Awaiting signature</div>
+      </div>
+    </div>
+  </article>
+
+  <section class="cert" id="cert">
+    <div class="ok">✓ COMPLETED · BOTH PARTIES SIGNED</div>
+    <h2>Certificate of completion</h2>
+    <dl>
+      <dt>Envelope</dt><dd class="mono" id="cEnv"></dd>
+      <dt>Document</dt><dd>Mutual Non-Disclosure Agreement (v2)</dd>
+      <dt>Fingerprint</dt><dd class="mono" id="cHash"></dd>
+      <dt>Signer 1</dt><dd id="cAlb"></dd>
+      <dt>Signer 2</dt><dd id="cSigner"></dd>
+      <dt>Verified by</dt><dd id="cVerify"></dd>
+      <dt>Device</dt><dd class="mono" id="cDevice"></dd>
+    </dl>
+    <a id="pdfLink" class="btn" download>Download signed PDF</a>
+    <p class="note">The fingerprint is a SHA-256 hash of the exact agreement text. If a single character changes, the fingerprint changes, so either party can prove this is the version that was signed. A signed copy has been emailed to both parties.</p>
+  </section>
+  <p class="foot">Document fingerprint (SHA-256): <span id="fp">…</span></p>
+</div>
+
+<!-- signing modal -->
+<div class="scrim" id="scrim">
+  <div class="modal">
+    <div id="step1">
+      <h2>Adopt your signature</h2>
+      <p class="sub">Confirm your details, then sign: type your name or draw it with your finger.</p>
+      <label class="f">Full name</label><input type="text" id="name" value="Tanishqa Kambli" autocomplete="name">
+      <label class="f">Title</label><input type="text" id="title" placeholder="Your job title, e.g. Founder" autocomplete="organization-title">
+      <label class="f">Email</label><input type="email" id="email" placeholder="you@company.com">
+      <label class="f">Your signature</label>
+      <div class="tabs"><button class="on" data-m="type">⌨︎ Type it</button><button data-m="draw">✍︎ Draw it</button></div>
+      <input type="text" id="sigText" placeholder="Type your full name to sign" autocomplete="off" autocapitalize="words">
+      <div class="preview" id="typed"><span class="ph">Your signature appears here</span></div>
+      <p class="hint" id="drawHint" style="display:none">Sign in the box with your finger (or mouse).</p>
+      <p class="hint" id="sigHint"></p>
+      <canvas id="pad"></canvas><button class="clear" id="clear">Clear</button>
+      <label class="consent"><input type="checkbox" id="agree"><span>I have read the Mutual Non-Disclosure Agreement. I agree that my electronic signature is as binding as a handwritten one, and I agree to use electronic records.</span></label>
+      <p class="err" id="err1"></p><button class="primary" id="toOtp" disabled>Continue</button>
+      <button class="ghost" id="cancel">Cancel</button>
+    </div>
+    <div id="step2" class="otp">
+      <h2>Confirm it's you</h2>
+      <p class="sub">We've sent a 6-digit code to <b id="otpTo"></b>.</p>
+      <p class="demo">It can take a minute to arrive. Check spam if you don't see it. The code expires in 10 minutes.</p>
+      <label class="f">Code</label><input type="text" id="code" inputmode="numeric" maxlength="6" placeholder="••••••">
+      <div style="height:14px"></div>
+      <p class="err" id="err2"></p><button class="primary" id="finish" disabled>Sign agreement</button>
+      <button class="ghost" id="back">Back</button>
+    </div>
+  </div>
+</div>
+
+<script type="text/markdown" id="md"># Mutual Non-Disclosure Agreement
+
+**This Agreement** is made on the date it is signed electronically (the "Effective Date") between:
+
+1. **Albion Stapleton, trading as Fourlite** ("Fourlite"), of 128 City Road, London EC1V 2NX, United Kingdom; and
+2. **MUSE INC ADVERTISING SERVICES LLC - SPC**, holding an Abu Dhabi mainland trade licence, of Zakher, Al Ain, Abu Dhabi, United Arab Emirates, represented by Tanishqa Kambli (the "Company").
+
+Each is a "Party"; together they are the "Parties".
+
+## 1. Purpose
+The Parties wish to share information to explore a possible collaboration, including artist roster and technology work and music-rights analysis such as label snapshots (the "Purpose").
+
+## 2. Confidential Information
+"Confidential Information" means any information one Party (the "Discloser") shares with the other (the "Recipient"), in any form, that is marked confidential or that a reasonable person would understand to be confidential. This includes business plans, products, technology, software, methods, analyses, label snapshots, data, unreleased recordings, artist and catalogue information, and pricing.
+
+It does not include information that:
+- (a) is or becomes public other than through the Recipient's breach;
+- (b) the Recipient already lawfully knew without a duty of confidence;
+- (c) the Recipient lawfully receives from a third party without a duty of confidence; or
+- (d) the Recipient develops independently without using the Discloser's information.
+
+An analysis, snapshot or compilation made by the Discloser is Confidential Information even if some of the information in it is public.
+
+## 3. Obligations
+The Recipient will:
+- (a) use Confidential Information only for the Purpose;
+- (b) keep it confidential and protect it with at least reasonable care;
+- (c) share it only with: (i) its Named Individual (for the Company, Tanishqa Kambli; for Fourlite, Albion Stapleton); (ii) its lawyers and accountants, who are bound by professional duties of confidence; and (iii) anyone else the Discloser agrees to in writing beforehand (email is enough). The Recipient will make sure everyone it shares with keeps the information confidential on terms at least as strict as these, and is responsible for any breach by them. The only other exception is clause 4 (required by law);
+- (d) not publish, post or forward Confidential Information to anyone outside clause 3(c), and not copy it except as needed for the Purpose; and
+- (e) not reverse-engineer or derive products from it.
+
+## 4. Required disclosure
+The Recipient may disclose Confidential Information if required by law, regulation or a court. Where lawful, it will give the Discloser prompt notice and disclose only what is required.
+
+## 5. Ownership
+All Confidential Information, and all intellectual property in it, stays with the Discloser. This Agreement grants no licence or other right, except to use the information for the Purpose.
+
+## 6. Right to share
+Each Party confirms that it has the right to share the information it discloses, including any information that belongs to a label, distributor, collecting society or other third party.
+
+## 7. Personal data
+Neither Party will share personal data (for example, artists' personal details or contact data) under this Agreement until the Parties have agreed separate written terms for it that meet the data protection laws that apply.
+
+## 8. Return or destruction
+On request, or when discussions end, the Recipient will promptly return or delete the Discloser's Confidential Information and confirm in writing (email is enough) that it has done so. It may keep copies required by law or held in routine backups, and those remain confidential.
+
+## 9. No obligation and no publicity
+Neither Party must disclose any particular information or enter into any further agreement. Nothing here creates a partnership, joint venture or agency. Neither Party will announce or publicise the discussions, or use the other's name or logo, without the other's written consent.
+
+## 10. Term
+This Agreement lasts 2 years from the Effective Date. Either Party may end it earlier by giving 30 days' written notice (email is enough). Confidentiality obligations continue for 3 years after it ends. Trade secrets stay protected for as long as they remain trade secrets.
+
+## 11. Remedies
+Unauthorised disclosure may cause harm that damages alone cannot remedy. The Discloser may seek an injunction or other equitable relief in addition to any other remedy.
+
+## 12. Electronic signature and authority
+The Parties agree that this Agreement may be signed electronically, including by typing or drawing a signature and clicking "Sign", and that an electronic signature with a recorded timestamp and email verification is as binding as a handwritten signature. Each person signing confirms that they are authorised to sign for the Party they represent.
+
+## 13. General
+- This is the entire agreement on its subject. It may be changed only in writing signed by both Parties.
+- Neither Party may assign it without the other's written consent, except that either Party may assign it to a company it controls or a successor to its business (for example, a future Fourlite limited company) on written notice.
+- If any term is unenforceable, the rest still applies.
+- **Governing law and jurisdiction:** this Agreement and any dispute arising from it are governed by the laws of England and Wales, and the courts of England and Wales have exclusive jurisdiction.</script>
+<script>
+// render the agreement from markdown (same text we hash)
+const md=document.getElementById('md').textContent.trim();
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+let html='',inList=false;
+md.split('\n').forEach(l=>{
+  if(/^- /.test(l)){if(!inList){html+='<ul>';inList=true}html+='<li>'+inl(l.slice(2))+'</li>';return}
+  if(inList){html+='</ul>';inList=false}
+  if(/^# /.test(l))html+='<h1>'+inl(l.slice(2))+'</h1>';
+  else if(/^## /.test(l))html+='<h2 class="sec">'+inl(l.slice(3))+'</h2>';
+  else if(/^\d+\. /.test(l))html+='<p>'+inl(l)+'</p>';
+  else if(l.trim())html+='<p>'+inl(l)+'</p>';
+});
+if(inList)html+='</ul>';
+document.getElementById('body').innerHTML=html;
+
+const $=id=>document.getElementById(id);
+const secs=[...document.querySelectorAll('h2.sec')];
+let idx=-1;
+// guided "Next" button, like DocuSign
+$('next').onclick=()=>{
+  if(idx<secs.length-1){idx++;secs[idx].scrollIntoView({behavior:'smooth',block:'start'});$('next').textContent='Next';$('barmsg').textContent='Clause '+(idx+1)+' of '+secs.length}
+  else{$('sigTan').scrollIntoView({behavior:'smooth',block:'center'});$('barmsg').textContent='Tap “Sign here” to sign.';$('next').textContent='Sign';$('next').onclick=()=>{if(open)openSign()}}
+};
+addEventListener('scroll',()=>{const h=document.documentElement;$('prog').style.width=Math.min(100,100*h.scrollTop/(h.scrollHeight-h.clientHeight))+'%'});
+
+// signing modal
+let mode='type';
+const openSign=()=>{$('scrim').classList.add('on')};
+$('signTag').onclick=openSign;
+$('cancel').onclick=()=>$('scrim').classList.remove('on');
+const norm=s=>s.trim().replace(/\s+/g,' ').toLowerCase();
+function renderTyped(){const v=$('sigText').value.trim();$('typed').innerHTML=v?'':'<span class="ph">Your signature appears here</span>';if(v)$('typed').textContent=v}
+$('sigText').oninput=()=>{renderTyped();check()};
+$('name').oninput=check;
+['title','email'].forEach(i=>$(i).oninput=check);
+$('agree').onchange=check;
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');mode=b.dataset.m;
+  $('typed').style.display=mode==='type'?'flex':'none';$('sigText').style.display=mode==='type'?'block':'none';$('pad').style.display=$('clear').style.display=$('drawHint').style.display=mode==='draw'?'block':'none';
+  if(mode==='draw')sizePad();check()});
+// draw pad
+const pad=$('pad'),ctx=pad.getContext('2d');let drawing=false,drawn=false;
+function sizePad(){const r=pad.getBoundingClientRect(),d=devicePixelRatio||1;pad.width=r.width*d;pad.height=r.height*d;ctx.scale(d,d);ctx.lineWidth=2.2;ctx.lineCap='round';ctx.strokeStyle='#1a2a8a';drawn=false}
+const pt=e=>{const r=pad.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+pad.onpointerdown=e=>{e.preventDefault();try{pad.setPointerCapture(e.pointerId)}catch(x){}drawing=true;ctx.beginPath();ctx.moveTo(...pt(e))};
+pad.onpointermove=e=>{if(!drawing)return;ctx.lineTo(...pt(e));ctx.stroke();drawn=true;check()};
+addEventListener('pointerup',()=>drawing=false);
+$('clear').onclick=()=>{sizePad();check()};
+function check(){
+  const st=norm($('sigText').value),nm=norm($('name').value);
+  const okSig=mode==='type'?(st.length>2&&st===nm):drawn;
+  $('sigHint').textContent=(mode==='type'&&st.length>2&&st!==nm)?'Type your name exactly as in “Full name” above.':'';
+  $('toOtp').disabled=!(okSig&&$('agree').checked&&/\S+@\S+\.\S+/.test($('email').value)&&$('title').value.trim());
+}
+
+const API='https://script.google.com/macros/s/AKfycbwR3rBg9HMDiwiibiim6XXvPFdsK7IE6RGa3I1Pu8woJCSjoJl-3m2dt-HnYjjHIyDbHg/exec';
+const ENV=$('env').textContent;
+const api=async b=>{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({envelope:ENV},b))});return r.json()};
+const gstFmt=iso=>new Date(iso).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',timeZone:'Asia/Dubai'})+' GST';
+let open=false;
+function showCert(c,pdfB64,pdfName){
+  $('tanBox').innerHTML='';const s=document.createElement('span');s.className='ink';s.textContent=c.signer.signatureText||c.signer.name;$('tanBox').appendChild(s);
+  $('tanLine').innerHTML=esc(c.signer.name)+', '+esc(c.signer.title)+'<br><span class="stamp">✓ Signed · '+esc(c.signer.signedAtGst)+'</span>';
+  $('cEnv').textContent=c.envelope;$('cHash').textContent=c.fingerprint;
+  $('cAlb').innerHTML='Albion Stapleton · Fourlite<br><span class="mono">'+esc(c.albion.signedAtGst)+'</span>';
+  $('cSigner').innerHTML=esc(c.signer.name)+' · '+esc(c.signer.title)+'<br><span class="mono">'+esc(c.signer.signedAtGst)+'</span>';
+  $('cVerify').textContent=c.verifiedBy;$('cDevice').textContent=(c.device||'').slice(0,120);
+  if(pdfB64){$('pdfLink').href='data:application/pdf;base64,'+pdfB64;$('pdfLink').download=pdfName||'signed.pdf'}else{$('pdfLink').style.display='none'}
+  $('cert').style.display='block';
+  $('barmsg').textContent='Completed. Both parties have signed.';$('next').textContent='Done';$('next').disabled=true;
+}
+(async()=>{
+  const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(md));
+  const hash=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
+  $('fp').textContent=hash;
+  try{
+    const s=await api({action:'status'});
+    if(s.albionSignedAt){$('albInk').style.visibility='visible';$('albStamp').outerHTML='<span class="stamp">✓ Signed · '+gstFmt(s.albionSignedAt)+'</span>'}
+    if(s.signed){$('signTag').remove();showCert(s.signed);return}
+    open=!!s.albionSignedAt&&s.expectedHash===hash;
+  }catch(e){}
+  if(!open){$('draft').style.display='block';$('signTag').disabled=true;$('signTag').textContent='Not open yet'}
+})();
+$('signTag').onclick=()=>{if(open)openSign()};
+$('toOtp').onclick=async()=>{
+  $('err1').textContent='';$('toOtp').disabled=true;$('toOtp').textContent='Sending code…';
+  try{const r=await api({action:'sendCode',email:$('email').value,name:$('name').value});
+    if(!r.ok)throw new Error(r.error);
+    $('otpTo').textContent=$('email').value;$('step1').style.display='none';$('step2').style.display='block';
+  }catch(e){$('err1').textContent=e.message||'Could not send the code.'}
+  $('toOtp').textContent='Continue';check();
+};
+$('back').onclick=()=>{$('step2').style.display='none';$('step1').style.display='block'};
+$('code').oninput=()=>{$('finish').disabled=!/^\d{6}$/.test($('code').value.trim())};
+$('finish').onclick=async()=>{
+  $('err2').textContent='';$('finish').disabled=true;$('finish').textContent='Signing…';
+  try{
+    const r=await api({action:'sign',name:$('name').value,title:$('title').value,email:$('email').value,code:$('code').value.trim(),text:md,sigType:mode,sigData:mode==='draw'?pad.toDataURL('image/png'):$('sigText').value.trim(),userAgent:navigator.userAgent});
+    if(!r.ok)throw new Error(r.error);
+    $('scrim').classList.remove('on');
+    if(mode==='draw'){showCert(r.cert,r.pdfBase64,r.pdfName);$('tanBox').innerHTML='';const img=new Image();img.src=pad.toDataURL();$('tanBox').appendChild(img)}
+    else showCert(r.cert,r.pdfBase64,r.pdfName);
+    $('cert').scrollIntoView({behavior:'smooth'});
+  }catch(e){$('err2').textContent=e.message||'Signing failed. Please try again.';$('finish').disabled=false}
+  $('finish').textContent='Sign agreement';
+};
+</script>
+</body>
+</html>
