@@ -102,6 +102,8 @@
 .h.s{font-size:clamp(1.6rem,5.6vw,2.4rem);max-width:22ch}
 .lede{font-size:clamp(1.05rem,3.6vw,1.3rem);line-height:1.5;max-width:40ch;margin:0;color:var(--mute)}
 .lede b{color:var(--ink);font-weight:600}
+.brk{display:flex;flex-direction:column;gap:6px;max-width:44ch;margin:22px 0 0;padding:14px 16px;border:1px solid var(--uae);border-left:4px solid var(--uae);border-radius:10px;background:var(--uae-soft);color:var(--ink);text-decoration:none;line-height:1.45;font-size:clamp(.98rem,3.2vw,1.08rem)}
+.brk-t{font-family:"IBM Plex Mono",monospace;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--uae)}
 .p{font-size:16px;line-height:1.6;color:var(--mute);max-width:56ch;margin:0;text-wrap:pretty}
 .p b{color:var(--ink);font-weight:500}
 .chip{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;padding:2px 7px;border-radius:999px;border:1px solid currentColor;white-space:nowrap;vertical-align:middle;margin-left:6px}
@@ -312,6 +314,7 @@ html:not(.js) .stack .panel,html:not(.js) .pin-sticky{position:relative;top:auto
     <div class="eye">A Fourlite project · Saudi neighbouring rights · 2026</div>
     <h1 class="h">Saudi Arabia just pressed play on <span class="grad">royalties.</span></h1>
     <p class="lede"><b>The right to be paid is live.</b> Since <span data-source="timeline" data-field="date" data-where="id=t10" id="h-d">—</span>, performers and labels earn when their music is played in public. The body that collects it is being built now.</p>
+    <a class="brk" href="#chapters"><span class="brk-t">Breaking · UAE · 30 Nov 2026</span><span><b>The UAE has postponed its 1 December start.</b> Music licence fees from businesses are on hold, with no new date.</span></a>
     <div class="trk" id="trk">
       <div class="trk-h"><span class="trk-l">Where the Saudi CMO stands · checked <span data-source="updates" data-field="date" data-where="scope=ksa" id="trk-c">—</span></span><span class="trk-n" data-source="cmo_done" data-field="label" data-row="0" id="trk-n">—</span></div>
       <ol class="trk-list" id="trk-list" data-source="cmo_status"></ol>
@@ -403,7 +406,7 @@ html:not(.js) .stack .panel,html:not(.js) .pin-sticky{position:relative;top:auto
   <div class="eye">FAQ</div>
   <h2 class="h s">common questions.</h2>
   <div class="faq">
-  <details><summary>Who will collect, and when?</summary><p>SAIP published a draft licensing regulation in March 2026 to prepare the first Saudi collecting body: a 3-year licence, membership as a mandate rather than a transfer, admin costs capped at 25%, and an external audit. A law-firm review on 27 August said the framework was not yet in place. SAIP's board discussed the draft on 28 September; no approval or licensed body had been announced by 16 November. Who will run it is not known. <span class="chip C">C</span></p></details>
+  <details><summary>Who will collect, and when?</summary><p>SAIP published a draft licensing regulation in March 2026 to prepare the first Saudi collecting body: a 3-year licence, membership as a mandate rather than a transfer, admin costs capped at 25%, and an external audit. A law-firm review on 27 August said the framework was not yet in place. SAIP's board discussed the draft on 28 September; no approval or licensed body had been announced by 5 December. Who will run it is not known. <span class="chip C">C</span></p></details>
   <details><summary>How is the money split between performer and label?</summary><p>One shared remuneration. Article 11 lets the two sides agree who claims and how it is divided, and sets no default and no fallback. <span class="chip C">C</span> Article 20 makes economic rights transferable, so a contract can probably move the performer's share. The collecting body's distribution rules may add a default, but none has been published. <span class="chip CE">CE</span></p></details>
   <details><summary>Our catalogue is with a major. Aren't we covered?</summary><p>Possibly for the label's half. Producer mandates usually don't claim the performers' side, and a distribution deal may not include neighbouring rights at all. In Saudi Arabia the claim is joint unless performer and label agree otherwise (Art. 11(2)), so a label-only mandate may not be enough without a performer agreement. Check both. <span class="chip CE">CE</span></p></details>
   <details><summary>Is online radio covered?</summary><p>Probably. Article 11 covers communication to the public "by any means", which plausibly includes simulcast and non-interactive webcasting. On-demand streaming is licensed directly under the exclusive making-available right, not through the collecting body. Untested until the first tariffs. <span class="chip CE">CE</span></p></details>
@@ -411,7 +414,7 @@ html:not(.js) .stack .panel,html:not(.js) .pin-sticky{position:relative;top:auto
   <details><summary>Do we need to register with SAIP?</summary><p>Registration is documentary and gives a rebuttable presumption of ownership. Where it opens for recordings, attach each holder's percentage (Arts. 45, 49(2), 61). <span class="chip C">C</span></p></details>
   <details><summary>How much will collection cost?</summary><p>The draft caps admin deductions at 25% of collections. For comparison, Greece's licensing front GEA spent 22.4% of collections in 2024 (19.4% on its own measure, before the member societies' own costs), and South Africa's SAMPRA 19.9%. <span class="chip C">C</span></p></details>
   <details><summary>Who has to pay?</summary><p>Only commercial use. Article 11(4) limits the right to commercial broadcast or communication; private and non-commercial uses and the statutory exceptions are out. <span class="chip C">C</span></p></details>
-  <details><summary>Can we collect anything before a Saudi body exists?</summary><p>For Saudi usage, no. But Saudi rights holders can already mandate EMRA or Music Nation for UAE income, which is collected from 1 December 2026, and foreign societies or agents for income abroad where their recordings qualify. <span class="chip CE">CE</span></p></details>
+  <details><summary>Can we collect anything before a Saudi body exists?</summary><p>For Saudi usage, no. Saudi labels (as producers) can mandate EMRA or MusicNation now. Whether those bodies will pay on Saudi-made recordings depends on their distribution rules, which are not yet published. UAE law gives the broadcast and public-performance payment to producers, not performers. UAE fee collection, due 1 December 2026, was postponed on 30 November with no new date. Saudi rights holders can also mandate foreign societies or agents for income abroad where their recordings qualify. This is information, not legal advice. <span class="chip CE">CE</span></p></details>
   </div>
 </div></section>
 
@@ -436,14 +439,14 @@ html:not(.js) .stack .panel,html:not(.js) .pin-sticky{position:relative;top:auto
   </div>
   <div class="sub-ch" id="uae">
     <div class="eye u">The UAE</div>
-    <h2 class="h s">the UAE switches on in <span data-source="uae_days" data-field="days" data-row="0" id="u-days">—</span> days.</h2>
-    <p class="p">Two licensed bodies, a tariff guide in force, collection from 1 December 2026, and 10% of collections to a music support fund. Tap a square for the milestone.</p>
+    <h2 class="h s">the UAE switch-on is postponed.</h2>
+    <p class="p">Two licensed bodies and a published tariff guide, with 10% of collections to go to a music support fund. Collection was due on 1 December 2026 but was postponed on 30 November, with no new date. Reports describe the pause as covering businesses and establishments; whether radio and TV licences are also paused has not been confirmed. Tap a square for the milestone.</p>
     <div id="tl-uae" data-source="timeline" style="min-height:150px;margin-top:22px"></div><div id="tl-uae-det" style="margin-top:12px;min-height:6rem"></div>
   </div>
   <div class="sub-ch" id="gulf">
     <div class="eye u">Who collects</div>
     <h2 class="h s">who collects what in the Gulf.</h2>
-    <p class="p">Four bodies, and where each stands (UAE collection starts 1 December 2026) on the performer and producer shares of neighbouring rights. Tap a body for the evidence on all four rights it could collect.</p>
+    <p class="p">Four bodies, and where each stands (UAE collection postponed on 30 November 2026, no new date) on the performer and producer shares of neighbouring rights. Tap a body for the evidence on all four rights it could collect.</p>
     <div class="cv" id="cv" data-source="coverage"></div>
     <div class="shape-key" aria-hidden="true"><span><i class="cv-i s-full"></i>collects</span><span><i class="cv-i s-half"></i>framework in place</span><span><i class="cv-i s-out"></i>claimed or expected</span><span><i class="cv-i s-none"></i>not stated</span></div>
     <div class="cv-det" id="cv-det" aria-live="polite"></div>
@@ -498,7 +501,7 @@ html:not(.js) .stack .panel,html:not(.js) .pin-sticky{position:relative;top:auto
     <div><h3>How to read it</h3><ul><li><b>C</b> confirmed: stated in the instrument or a named official, legal or published source.</li><li><b>CE</b> calibrated estimate: calculated or inferred, with the working shown.</li><li><b>D</b> directional: a single secondary source, or not yet verified.</li><li>Orange is Saudi Arabia. Violet is the UAE and other comparison markets.</li></ul></div>
     <div><h3>Methodology</h3><ul><li>Primary text: the Royal Decree and the gazetted Implementing Regulations.</li><li>Draft CMO regulation as reported in Arabic press; law-firm analysis from Gowling WLG, Baker McKenzie, Al Tamimi.</li><li>Market estimate: UAE all-music tariff bands applied to MBC's BOCA segment and the licensed hotel count, then 50% taken as the recordings share (assumption). Comparable bodies' collections per person × Saudi population as a cross-check.</li></ul></div>
     <div><h3>Honesty</h3><ul><li>No estimate is presented as a fact.</li><li>The market estimate is the level once licensing is in place at UAE-style rates, not a year-one forecast.</li><li>No streaming data is used to size public performance.</li><li>No CMO data. Independent of any collecting body.</li></ul></div>
-    <div><h3>Limitations</h3><ul><li>Turkey's figure is producer distributions only; Morocco publishes none.</li><li>Portugal's figure may cover producers only.</li><li>Draft CMO regulation: SAIP's board discussed it on 28 Sep 2026; nothing later found by 16 Nov.</li><li>The UAE split between songs and recordings is unpublished, so the 50% recordings share is an assumption.</li><li>UAE rates are single-source (Al Tamimi).</li><li>Term of protection unconfirmed.</li></ul></div>
+    <div><h3>Limitations</h3><ul><li>Turkey's figure is producer distributions only; Morocco publishes none.</li><li>Portugal's figure may cover producers only.</li><li>Draft CMO regulation: SAIP's board discussed it on 28 Sep 2026; nothing later found by 5 Dec.</li><li>The UAE split between songs and recordings is unpublished, so the 50% recordings share is an assumption.</li><li>UAE rates are single-source (Al Tamimi).</li><li>Term of protection unconfirmed.</li></ul></div>
     <div><h3>Credits</h3><ul><li>Research and design: Albion Stapleton.</li><li>A Fourlite project. Fourlite builds tools for rights transparency, including NRAI.</li></ul></div>
   </div>
 </div></section>
@@ -840,7 +843,7 @@ dash.onData(() => window.gmDraw());
     'c-findings': () => { const s = el('span'); s.append(mk('tz-f', 'ksa_licensed', 'count'), ' collecting bodies licensed'); return s; },
     'c-timeline': () => { const s = el('span', null, 'latest: '); const d = el('span', null, '—'); d.id = 'tz-t'; d.dataset.source = 'timeline'; d.dataset.field = 'date'; s.append(d); return s; },
     'c-market': () => { const s = el('span'); s.append(mk('tz-ml', 'ksa_central', 'low'), '–', mk('tz-mh', 'ksa_central', 'high'), ' a year, estimated'); return s; },
-    'c-beyond': () => { const s = el('span', null, 'UAE collection starts in '); s.append(mk('tz-u', 'uae_days', 'days'), ' days'); return s; },
+    'c-beyond': () => el('span', null, 'UAE collection postponed, no new date'),
     'c-library': () => { const s = el('span'); s.append(mk('tz-l', 'library_count', 'label')); return s; }
   };
   chs.forEach((c, i) => { const li = el('li'); const b = el('button', 'card' + (c.id === 'c-beyond' ? ' u' : '')); b.type = 'button';

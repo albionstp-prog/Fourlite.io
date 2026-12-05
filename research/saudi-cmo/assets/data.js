@@ -101,20 +101,20 @@ window.NR_DATA = {
  "bottom_up": [
   {
    "id": "b1",
-   "label": "Broadcast",
+   "label": "Broadcast (on hold)",
    "low": 7.55,
    "high": 11.32,
-   "basis": "MBC Group BOCA segment (broadcasting and other commercial activities, pan-MENA) SAR 2.831bn (C) × 1%–1.5%, a central slice of the UAE broadcaster band of 0.25%–3%, ÷ 3.75 SAR/US$. The segment includes non-Saudi and non-broadcast revenue, and other Saudi broadcasters are not counted; the net effect is an assumption of unknown size. UAE rates are for one all-music licence (songs and recordings)",
+   "basis": "MBC Group BOCA segment (broadcasting and other commercial activities, pan-MENA) SAR 2.831bn (C) × 1%–1.5%, a central slice of the UAE broadcaster band of 0.25%–3%, ÷ 3.75 SAR/US$. The segment includes non-Saudi and non-broadcast revenue, and other Saudi broadcasters are not counted; the net effect is an assumption of unknown size. UAE rates are for one all-music licence (songs and recordings). UAE fees are paused and under ministry review after the 30 Nov postponement; rates and start date may change. Estimate on hold until a new date is set (CE)",
    "tier": "CE",
    "source": "MBC Group FY2025 results; UAE rates single-source (Al Tamimi, 19 Aug 2026)",
    "url": "https://www.tamimi.com/news/uae-music-royalty-collection-to-start-december-1-2026/"
   },
   {
    "id": "b2",
-   "label": "Hotels",
+   "label": "Hotels (on hold)",
    "low": 9.69,
    "high": 19.38,
-   "basis": "2,847 licensed hotels (C, GASTAT Q4 2025) × AED 12,500–25,000 a year, from half to the full UAE hotel ceiling, ÷ 3.6725 AED/US$. Upper-end: the UAE tariff is tiered by stars and rooms, and most Saudi licensed hotels are small. Serviced apartments, venues, events and retail not counted. UAE rates are for one all-music licence (songs and recordings)",
+   "basis": "2,847 licensed hotels (C, GASTAT Q4 2025) × AED 12,500–25,000 a year, from half to the full UAE hotel ceiling, ÷ 3.6725 AED/US$. Upper-end: the UAE tariff is tiered by stars and rooms, and most Saudi licensed hotels are small. Serviced apartments, venues, events and retail not counted. UAE rates are for one all-music licence (songs and recordings). UAE fees are paused and under ministry review after the 30 Nov postponement; rates and start date may change. Estimate on hold until a new date is set (CE)",
    "tier": "CE",
    "source": "GASTAT; UAE rates single-source (Al Tamimi, 19 Aug 2026)",
    "url": "https://www.tamimi.com/news/uae-music-royalty-collection-to-start-december-1-2026/"
@@ -147,7 +147,7 @@ window.NR_DATA = {
    "stage": "Final licensing rules issued",
    "status": "pending",
    "date": "",
-   "evidence": "SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 16 Nov 2026 (timeline t17)",
+   "evidence": "SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 5 Dec 2026 (timeline t17)",
    "tier": "C",
    "url": "https://www.saip.gov.sa/ar/media-center/media-library/media-center/3093"
   },
@@ -189,7 +189,7 @@ window.NR_DATA = {
    "country": "KSA",
    "type": "Pending",
    "rights": "Expected: equitable remuneration (performers and producers)",
-   "milestone": "Draft licensing regulation Mar 2026; SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 16 Nov 2026",
+   "milestone": "Draft licensing regulation Mar 2026; SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 5 Dec 2026",
    "partners": "Not announced",
    "tier": "CE",
    "source": "25H (single source); draft's existence confirmed by SAIP, 28 Sep 2026",
@@ -201,7 +201,7 @@ window.NR_DATA = {
    "country": "UAE",
    "type": "Non-profit CMO",
    "rights": "Authors' and neighbouring rights",
-   "milestone": "Licensed Apr 2025; collects from 1 Dec 2026; SCAPR member (2026)",
+   "milestone": "Licensed Apr 2025; SCAPR member (2026); fee collection due 1 Dec 2026, postponed 30 Nov with no new date",
    "partners": "Sacem; framework designed with IFPI and PPL; IFPI MENA",
    "tier": "C",
    "source": "Hadef; Al Tamimi; InterSpace",
@@ -213,7 +213,7 @@ window.NR_DATA = {
    "country": "UAE",
    "type": "Commercial CMO",
    "rights": "Public performance, mechanical, neighbouring rights",
-   "milestone": "Permit Jun 2025; collecting from 1 Dec 2026",
+   "milestone": "Permit Jun 2025; fee collection due 1 Dec 2026, postponed 30 Nov with no new date",
    "partners": "BMI; SoundExchange (reciprocal NR agreement, 17 Sep 2026)",
    "tier": "C",
    "source": "Music Business Worldwide",
@@ -328,7 +328,7 @@ window.NR_DATA = {
    "right_order": 0,
    "status": "Framework",
    "tier": "C",
-   "basis": "Licensed (permit Jun 2025); collects from 1 Dec 2026. Reciprocal NR agreement with SoundExchange (17 Sep 2026)",
+   "basis": "Licensed (permit Jun 2025); collection postponed 30 Nov 2026, no new date. Reciprocal NR agreement with SoundExchange (17 Sep 2026)",
    "url": "https://musicbusinessworldwide.com/soundexchange-strikes-reciprocal-agreement-with-the-uaes-musicnation-opening-neighboring-rights-royalty-flows-in-both-markets"
   },
   {
@@ -339,7 +339,7 @@ window.NR_DATA = {
    "right_order": 1,
    "status": "Framework",
    "tier": "C",
-   "basis": "Licensed (permit Jun 2025); collects from 1 Dec 2026. Reciprocal NR agreement with SoundExchange (17 Sep 2026)",
+   "basis": "Licensed (permit Jun 2025); collection postponed 30 Nov 2026, no new date. Reciprocal NR agreement with SoundExchange (17 Sep 2026)",
    "url": "https://musicbusinessworldwide.com/soundexchange-strikes-reciprocal-agreement-with-the-uaes-musicnation-opening-neighboring-rights-royalty-flows-in-both-markets"
   },
   {
@@ -350,7 +350,7 @@ window.NR_DATA = {
    "right_order": 2,
    "status": "Framework",
    "tier": "CE",
-   "basis": "Licensed; collects from 1 Dec 2026. Public performance via BMI partnership",
+   "basis": "Licensed; collection postponed 30 Nov 2026, no new date. Public performance via BMI partnership",
    "url": "https://interspacemusic.com/blog/uae-first-music-licence-rate-card-most-streamed-artist-2025-drake/"
   },
   {
@@ -361,7 +361,7 @@ window.NR_DATA = {
    "right_order": 3,
    "status": "Framework",
    "tier": "CE",
-   "basis": "Licensed; collects from 1 Dec 2026. Permit covers mechanical rights",
+   "basis": "Licensed; collection postponed 30 Nov 2026, no new date. Permit covers mechanical rights",
    "url": "https://interspacemusic.com/blog/uae-first-music-licence-rate-card-most-streamed-artist-2025-drake/"
   },
   {
@@ -372,7 +372,7 @@ window.NR_DATA = {
    "right_order": 0,
    "status": "Framework",
    "tier": "C",
-   "basis": "Licensed Apr 2025; collects from 1 Dec 2026. SCAPR member (2026); IFPI MENA works with EMRA on performance-royalty collection",
+   "basis": "Licensed Apr 2025; collection postponed 30 Nov 2026, no new date. SCAPR member (2026); IFPI MENA works with EMRA on performance-royalty collection",
    "url": "https://www.scapr.org/wp-content/uploads/2026/07/SCAPR-Public-Report-2026.pdf"
   },
   {
@@ -383,7 +383,7 @@ window.NR_DATA = {
    "right_order": 1,
    "status": "Framework",
    "tier": "C",
-   "basis": "Licensed Apr 2025; collects from 1 Dec 2026. SCAPR member (2026); IFPI MENA works with EMRA on performance-royalty collection",
+   "basis": "Licensed Apr 2025; collection postponed 30 Nov 2026, no new date. SCAPR member (2026); IFPI MENA works with EMRA on performance-royalty collection",
    "url": "https://www.scapr.org/wp-content/uploads/2026/07/SCAPR-Public-Report-2026.pdf"
   },
   {
@@ -394,7 +394,7 @@ window.NR_DATA = {
    "right_order": 2,
    "status": "Framework",
    "tier": "CE",
-   "basis": "Licensed Apr 2025; collects from 1 Dec 2026. Sacem representation agreement (Feb 2026)",
+   "basis": "Licensed Apr 2025; collection postponed 30 Nov 2026, no new date. Sacem representation agreement (Feb 2026)",
    "url": "https://www.musicbusinessworldwide.com/sacem-secures-landmark-agreement-with-uae-based-cmo-the-emirates-music-rights-association-emra"
   },
   {
@@ -460,7 +460,7 @@ window.NR_DATA = {
    "right_order": 0,
    "status": "Expected",
    "tier": "C",
-   "basis": "Right exists in law (Art. 11); draft licensing regulation Mar 2026; SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 16 Nov 2026",
+   "basis": "Right exists in law (Art. 11); draft licensing regulation Mar 2026; SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 5 Dec 2026",
    "url": "https://www.saip.gov.sa/ar/media-center/media-library/media-center/3093"
   },
   {
@@ -471,7 +471,7 @@ window.NR_DATA = {
    "right_order": 1,
    "status": "Expected",
    "tier": "C",
-   "basis": "Right exists in law (Art. 11); draft licensing regulation Mar 2026; SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 16 Nov 2026",
+   "basis": "Right exists in law (Art. 11); draft licensing regulation Mar 2026; SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 5 Dec 2026",
    "url": "https://www.saip.gov.sa/ar/media-center/media-library/media-center/3093"
   },
   {
@@ -556,7 +556,7 @@ window.NR_DATA = {
   {
    "id": "L06",
    "group": "analysis",
-   "title": "UAE music royalty collection to start on 1 December 2026 (tariff bands)",
+   "title": "UAE music royalty collection to start on 1 December 2026 (tariff bands) (start postponed 30 Nov 2026)",
    "publisher": "Al Tamimi & Co",
    "type": "Legal analysis",
    "date": "2026-08-19",
@@ -794,6 +794,17 @@ window.NR_DATA = {
    "date_label": "2026",
    "tier": "C",
    "url": "https://saudigazette.com.sa/article/659765/business/mbc-group-revenue-rises-29-to-sr54-billion-in-2025"
+  },
+  {
+   "id": "L28",
+   "group": "uae",
+   "title": "UAE postpones music licensing fees",
+   "publisher": "Khaleej Times",
+   "type": "Press report",
+   "date": "2026-11-30",
+   "date_label": "",
+   "tier": "C",
+   "url": "https://www.khaleejtimes.com/uae/uae-postpones-start-date-for-collection-of-music-licensing-fees"
   }
  ],
  "regime": [
@@ -881,7 +892,7 @@ window.NR_DATA = {
   {
    "id": "r09",
    "area": "Collecting body",
-   "position": "The Implementing Regulations contain no collective management chapter; SAIP's draft licensing regulation (Mar 2026) sets a 3-year licence, mandate not ownership transfer, a 25% admin-cost cap and external audit. SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 16 Nov 2026",
+   "position": "The Implementing Regulations contain no collective management chapter; SAIP's draft licensing regulation (Mar 2026) sets a 3-year licence, mandate not ownership transfer, a 25% admin-cost cap and external audit. SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 5 Dec 2026",
    "plain": "The rules for the collecting society are drafted, not final",
    "tier": "C",
    "source": "Umm Al-Qura; 25H; SAIP",
@@ -1224,12 +1235,35 @@ window.NR_DATA = {
    "url": "https://www.saip.gov.sa/ar/media-center/media-library/media-center/3093"
   },
   {
+   "id": "t20",
+   "date": "2026-09-28",
+   "jurisdiction": "UAE",
+   "event": "EMRA publishes the UAE tariff schedule on its site (the ministry set the rates on 11 Aug 2026 under Resolution 136)",
+   "plain": "The UAE collecting body posts the rates",
+   "status": "done",
+   "tier": "C",
+   "source": "EMRA news (emraorg.ae, read 5 Dec 2026)",
+   "url": "https://emraorg.ae/"
+  },
+  {
+   "id": "t19",
+   "date": "2026-11-30",
+   "jurisdiction": "UAE",
+   "event": "Ministry of Economy and Tourism postpones collection of music-use fees on 30 Nov, a day before the 1 Dec start, for 'further study of regulatory requirements'. No new date. Reports describe the pause as covering fees from businesses and establishments; whether radio and TV licences are also paused has not been confirmed.",
+   "plain": "The UAE puts music licence fees on hold",
+   "status": "done",
+   "tier": "C",
+   "note": "scope CE",
+   "source": "Ministry of Economy and Tourism via Khaleej Times; The National; Gulf News",
+   "url": "https://www.khaleejtimes.com/uae/uae-postpones-start-date-for-collection-of-music-licensing-fees"
+  },
+  {
    "id": "t11",
    "date": "2026-12-01",
    "jurisdiction": "UAE",
-   "event": "UAE tariffs and collection begin under the Collective Management Guide for Music (Ministerial Resolution 136 of 2026)",
-   "plain": "UAE businesses start paying for music licences",
-   "status": "upcoming",
+   "event": "Planned start of UAE fee collection under Ministerial Resolution 136 of 2026 (Collective Management in Music Guide). Postponed on 30 Nov 2026; no new date.",
+   "plain": "UAE businesses were due to start paying for music licences",
+   "status": "postponed",
    "tier": "C",
    "source": "Ministry of Economy and Tourism via Gulf News; Aletihad",
    "url": "https://en.aletihad.ae/news/uae/4684617/"
@@ -1243,7 +1277,7 @@ window.NR_DATA = {
    "plain": "Saudi Arabia licenses its first collecting society",
    "status": "pending",
    "tier": "C",
-   "source": "SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 16 Nov 2026",
+   "source": "SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 5 Dec 2026",
    "url": "https://www.saip.gov.sa/ar/media-center/media-library/media-center/3093"
   }
  ],
@@ -1405,6 +1439,22 @@ window.NR_DATA = {
  ],
  "updates": [
   {
+   "id": "u08",
+   "date": "2026-12-05",
+   "scope": "ksa",
+   "headline": "Status check: still no final rules and no licensed Saudi collecting body; SAIP's 28 Sep board discussion is the latest step found. In the UAE, the 1 December start of music-fee collection was postponed on 30 November, with no new date.",
+   "tier": "C",
+   "url": "https://www.saip.gov.sa/ar/media-center/media-library/media-center/3093"
+  },
+  {
+   "id": "u07",
+   "date": "2026-12-05",
+   "scope": "monitor",
+   "headline": "UAE context updated: the Ministry of Economy and Tourism postponed music-fee collection on 30 Nov 2026 for further study, with no new date; 1 December dates corrected throughout. Whether radio and TV licences are also paused is unconfirmed.",
+   "tier": "C",
+   "url": "https://www.khaleejtimes.com/uae/uae-postpones-start-date-for-collection-of-music-licensing-fees"
+  },
+  {
    "id": "u06",
    "date": "2026-11-16",
    "scope": "monitor",
@@ -1463,7 +1513,7 @@ window.NR_DATA = {
   {
    "id": "w02",
    "question": "When will the final licensing regulation be issued?",
-   "why": "Nothing is collected in Saudi Arabia until a licensed body exists. SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 16 Nov 2026",
+   "why": "Nothing is collected in Saudi Arabia until a licensed body exists. SAIP's board discussed the draft on 28 Sep 2026; no approval and no licensed CMO announced by 5 Dec 2026",
    "tier": "C"
   },
   {
