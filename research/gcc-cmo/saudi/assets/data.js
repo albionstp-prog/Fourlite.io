@@ -111,12 +111,12 @@ window.NR_DATA = {
   },
   {
    "id": "b2",
-   "label": "Hotels (on hold)",
-   "low": 9.69,
-   "high": 19.38,
-   "basis": "2,847 licensed hotels (C, GASTAT Q4 2025) × AED 12,500–25,000 a year, from half to the full UAE hotel ceiling, ÷ 3.6725 AED/US$. Upper-end: the UAE tariff is tiered by stars and rooms, and most Saudi licensed hotels are small. Serviced apartments, venues, events and retail not counted. UAE rates are for one all-music licence (songs and recordings). UAE fees are paused and under ministry review after the 30 Nov postponement; rates and start date may change. Estimate on hold until a new date is set (CE)",
+   "label": "Hotels outside Makkah and Madinah (on hold)",
+   "low": 5.04,
+   "high": 10.08,
+   "basis": "About 1,480 hotels: the 2,847 licensed hotels (C, GASTAT Q4 2025) × 52%, the share of licensed facilities outside the Makkah and Madinah regions (C, Ministry of Tourism Annual Statistical Report 2025: Makkah 2,238 and Madinah 610 of 5,937 facilities, and 77% of rooms). We leave those regions out because they are mostly pilgrim hotels, where we judge background-music licensing unlikely; the cut also removes Jeddah and Taif, so this line is on the low side. Each hotel × AED 12,500–25,000 a year, from half to the full UAE hotel ceiling, ÷ 3.6725 AED/US$. Upper-end: the UAE tariff is tiered by stars and rooms, and most Saudi licensed hotels are small. Serviced apartments, venues, events and retail not counted. UAE rates are for one all-music licence (songs and recordings). UAE fees are paused and under ministry review after the 30 Nov postponement; rates and start date may change. Estimate on hold until a new date is set (CE)",
    "tier": "CE",
-   "source": "GASTAT; UAE rates single-source (Al Tamimi, 19 Aug 2026)",
+   "source": "GASTAT; Saudi Ministry of Tourism Annual Statistical Report 2025; UAE rates single-source (Al Tamimi, 19 Aug 2026)",
    "url": "https://www.tamimi.com/news/uae-music-royalty-collection-to-start-december-1-2026/"
   }
  ],

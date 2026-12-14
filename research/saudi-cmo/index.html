@@ -37,7 +37,42 @@ h1 em,h2 em{color:var(--orange)}.lime h2 em{color:var(--garnet)}.snow h2 em{colo
 .kick::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor}
 h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.04em}
 h2{font-size:clamp(40px,6.4vw,84px);line-height:.95;margin-top:16px;max-width:15ch}
-.lede{font-size:clamp(18px,2vw,22px);line-height:1.45;max-width:38rem;margin:22px 0 0;opacity:.82}
+.lede{font-size:clamp(18px,2vw,22px);line-height:1.45;max-width:none;margin:22px 0 0;opacity:.82}
+/* split: text + side visual */
+.split{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.split{grid-template-columns:1.1fr 1fr;column-gap:64px}.split.rev .spt{order:2}.split h2{font-size:clamp(40px,4.8vw,68px)}}
+.viz{margin:0}
+.payviz{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vpt{border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.vpt b{font-size:20px;line-height:1.15;letter-spacing:-.02em}
+.vpt small{font-size:13px;line-height:1.4;opacity:.9}
+.vpk{background:var(--orange);color:var(--kite)}
+.vpk small,.vsk small{opacity:1}
+.vpu{background:var(--garnet);color:var(--snow);margin-top:44px;padding-bottom:30px}
+.vpi{grid-column:1/-1;background:var(--snow);color:var(--kite);margin:-14px 0 0 18%;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.vsp{display:flex;gap:6px;flex-wrap:wrap}
+.vsp i{font-style:normal;font-size:13px;padding:5px 11px;border-radius:999px;background:currentColor}
+.vpk .vsp i{background:var(--kite);color:var(--orange)}
+.vpu .vsp i{background:var(--snow);color:var(--garnet)}
+.vpu .vsp i.q{background:transparent;color:var(--snow);border:1.5px dashed var(--snow)}
+.vpi ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14px}
+.vpi li::before{content:"○";margin-right:8px}.vpi li.ok::before{content:"●";color:#D9441C}
+.sumviz{display:grid;gap:10px}
+.svk{opacity:.8}
+.vsg{display:grid;grid-template-columns:5fr 8fr;gap:10px;min-height:220px}
+.vst{border-radius:14px;padding:18px;display:flex;flex-direction:column;justify-content:space-between}
+.vst b{font-size:clamp(44px,5vw,68px);font-weight:300;letter-spacing:-.04em;line-height:1}
+.vsk{background:var(--orange);color:var(--kite)}.vsu{background:var(--garnet);color:var(--snow)}
+.vso{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.vso span{border:1.5px dashed rgba(53,30,28,.4);border-radius:10px;padding:12px 8px;font-size:13px;text-align:center;opacity:.8}
+.stot{display:flex;align-items:baseline;gap:12px;border-top:2px solid currentColor;padding-top:10px;margin-top:4px}
+.stot i{font-style:normal;font-size:28px;font-weight:300}.stot b{font-size:40px;letter-spacing:-.03em}.stot span{font-size:15px}
+.sumviz small{font-size:13px;opacity:.85}
+.orbw svg{width:100%;max-width:520px;height:auto;display:block;margin:0 auto;color:var(--kite)}
+.orb .ol{font-size:11px;fill:var(--kite);opacity:.8;font-family:var(--g);letter-spacing:.03em}.orb .ol.b{font-weight:600;opacity:1;font-size:12px}
+.orb .od{font-weight:700;font-family:var(--g)}
+.orbw figcaption{font-size:13px;text-align:center;margin-top:8px;opacity:.85}
+@media(max-width:520px){.vpu{margin-top:0}.vpi{margin:0}.vsg{min-height:160px}}
 /* hero */
 .hero{background:var(--kite);padding-top:clamp(40px,7vh,80px);padding-bottom:clamp(40px,7vh,80px)}
 .hero .kick{color:var(--orange)}
@@ -130,7 +165,7 @@ h1{font-size:clamp(44px,6vw,88px);line-height:.94;margin-top:20px;max-width:13ch
 .qs{flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
 .qs span{height:42px;border-radius:999px;border:1px solid rgba(245,244,237,.35);display:flex;align-items:center;justify-content:center;font-family:var(--m);font-size:12px}
 @keyframes q0{0%,48%{background:transparent;color:#F5F4ED}52%,96%{background:#CBD665;color:#351E1C}100%{background:transparent;color:#F5F4ED}}.q0{animation:q0 9s infinite}@keyframes q1{0%,58%{background:transparent;color:#F5F4ED}62%,96%{background:#CBD665;color:#351E1C}100%{background:transparent;color:#F5F4ED}}.q1{animation:q1 9s infinite}@keyframes q2{0%,68%{background:transparent;color:#F5F4ED}72%,96%{background:#CBD665;color:#351E1C}100%{background:transparent;color:#F5F4ED}}.q2{animation:q2 9s infinite}@keyframes q3{0%,78%{background:transparent;color:#F5F4ED}82%,96%{background:#CBD665;color:#351E1C}100%{background:transparent;color:#F5F4ED}}.q3{animation:q3 9s infinite}
-.clock-note{margin:14px 0 0;opacity:.7;font-size:15px;max-width:44rem}
+.clock-note{margin:14px 0 0;opacity:.7;font-size:15px;max-width:none}
 /* forecast */
 .chartbox{margin-top:44px;background:#fff;border-radius:28px;padding:22px 18px 10px}
 .chartbox svg{width:100%;height:auto;display:block}
@@ -157,7 +192,7 @@ h1{font-size:clamp(44px,6vw,88px);line-height:.94;margin-top:20px;max-width:13ch
 .note b{display:block;font-size:20px;letter-spacing:-.02em;margin-bottom:8px}
 .sim{margin-top:44px;background:var(--ex);color:var(--snow);border-radius:28px;padding:clamp(20px,3vw,34px)}
 .simhead{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:flex-start}
-.simsub{margin:8px 0 0;opacity:.7;max-width:36rem;font-size:15px}
+.simsub{margin:8px 0 0;opacity:.7;max-width:none;font-size:15px}
 .reset{min-height:44px}
 .scn{margin-top:22px;display:grid;gap:6px}
 .srow{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;padding:6px 0;border-top:1px solid rgba(245,244,237,.1)}
@@ -181,12 +216,21 @@ h1{font-size:clamp(44px,6vw,88px);line-height:.94;margin-top:20px;max-width:13ch
 .rk .ln{grid-column:1/-1;height:3px;background:rgba(245,244,237,.08);border-radius:3px;margin-top:6px;overflow:hidden}
 .rk .ln i{display:block;height:100%;border-radius:3px;transition:width .5s}
 .eq{margin-top:40px;display:grid;gap:10px}
-.eqr{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 0;border-top:1px solid rgba(53,30,28,.15)}
-.eqr b{min-width:150px;font-weight:600}
-.eqr span{border:1px solid rgba(53,30,28,.3);border-radius:999px;padding:7px 13px;font-size:14px}
-.eqr span.hi{background:var(--kite);color:var(--snow);border-color:var(--kite)}
-.eqr i{font-style:normal;opacity:.8;font-weight:300;font-size:20px}
-.eqn{font-size:14px;opacity:.9;margin:8px 0 0;max-width:60rem;line-height:1.55}
+.eqr{display:grid;grid-template-columns:150px 1fr;column-gap:16px;row-gap:8px;align-items:center;padding:16px 0;border-top:1px solid rgba(53,30,28,.15)}
+.eqr b{font-weight:600}
+.eqs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;white-space:nowrap;min-width:0}
+.eqs span{border:1px solid rgba(53,30,28,.3);border-radius:999px;padding:7px 13px;font-size:14px}
+.eqs span.hi{background:var(--kite);color:var(--snow);border-color:var(--kite);font-weight:600;min-width:210px;text-align:center}
+.eqs i{font-style:normal;opacity:.8;font-weight:300;font-size:20px;width:18px;text-align:center}
+.eqs i.eqto{margin-left:0}
+.eqs .eqg{display:flex;gap:8px;align-items:center;margin-left:auto;font-style:normal}
+.eqr small{grid-column:2;font-size:13px;line-height:1.5;opacity:.85}
+.eqr small a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:1000px){.eqs .eqg{display:contents}.eqr{grid-template-columns:1fr}.eqr small{grid-column:1}.eqs{display:grid;grid-template-columns:24px auto;justify-content:start;gap:6px 8px;white-space:normal}.eqs span{grid-column:2;justify-self:start}.eqs i{grid-column:1}.eqs i.eqto{margin:0;padding-top:10px;position:relative;align-self:end}.eqs i.eqto::before{content:"";position:absolute;left:0;top:0;width:min(260px,80vw);border-top:2px solid currentColor;opacity:.6}.eqs span.hi{margin-top:8px;min-width:0}}
+.pkey{margin:12px 0 0;font-size:13px;opacity:.9}
+.estn{margin:18px 0 0;max-width:none;font-size:15px;line-height:1.5;border-left:3px solid #D9441C;padding:2px 0 2px 14px}
+.blkc p a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.eqn{font-size:14px;opacity:.9;margin:8px 0 0;max-width:none;line-height:1.55}
 /* signposts */
 .lime{background:var(--lime);color:var(--ex)}
 .lime .kick{color:var(--ex)}
@@ -242,15 +286,15 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
         <h1>The Gulf is about to <em>start paying for its music.</em></h1>
       </div>
       <div class="hb">
-        <p class="lede">Hotels, radio, malls and airlines across the Gulf play recorded music all day. Soon they will pay for it, and that money will flow to the labels and artists behind the tracks. We expect the first payouts in 2028 and about $25m a year by 2031. Here is how it flows, and who gets it.</p>
+        <p class="lede">Hotels, radio, malls and airlines across the Gulf play recorded music all day. Soon they will pay for it, and that money will flow to the labels and artists behind the tracks. We expect the first payouts in 2028. By 2031, about $26m a year collected and about $18m paid to labels and artists. Here is how it flows, and who gets it.</p>
         <div class="go"><a class="pill alt" href="#flow">How the money flows ↓</a><a class="pill" href="#forecast">The five-year forecast ↓</a></div>
       </div>
-      <div class="meterc" role="img" aria-label="Our forecast: money collected across the GCC rises from $3m in 2027 to $25m a year in 2031; paid to labels and artists rises from $0 to about $17m.">
+      <div class="meterc" role="img" aria-label="Our forecast: money collected across the GCC rises from $4.5m in 2027 to $26m a year in 2031; paid to labels and artists rises from $0 to about $18m.">
       <div class="mono">Collected across the GCC each year · our forecast</div>
       <div class="myr" id="myr">2031</div>
-      <div class="mamt">$<span id="mamt">25</span><small>m</small></div>
-      <div class="mpaid"><span>Paid to labels and artists</span><b>$<span id="mpd">17</span>m</b></div>
-      <div class="ybars"><div class="yb" data-y="2027" data-c="3" data-p="0"><i style="--h:12%"></i><span>2027</span></div><div class="yb" data-y="2028" data-c="11" data-p="2.3"><i style="--h:44%"></i><span>2028</span></div><div class="yb" data-y="2029" data-c="18" data-p="8.5"><i style="--h:72%"></i><span>2029</span></div><div class="yb" data-y="2030" data-c="22" data-p="14"><i style="--h:88%"></i><span>2030</span></div><div class="yb" data-y="2031" data-c="25" data-p="17.2"><i style="--h:100%"></i><span>2031</span></div></div>
+      <div class="mamt">$<span id="mamt">26</span><small>m</small></div>
+      <div class="mpaid"><span>Paid to labels and artists</span><b>$<span id="mpd">18</span>m</b></div>
+      <div class="ybars"><div class="yb" data-y="2027" data-c="4.5" data-p="0"><i style="--h:18%"></i><span>2027</span></div><div class="yb" data-y="2028" data-c="13.5" data-p="3.4"><i style="--h:54%"></i><span>2028</span></div><div class="yb" data-y="2029" data-c="19" data-p="10.4"><i style="--h:76%"></i><span>2029</span></div><div class="yb" data-y="2030" data-c="23" data-p="14.6"><i style="--h:92%"></i><span>2030</span></div><div class="yb" data-y="2031" data-c="26" data-p="17.7"><i style="--h:104%"></i><span>2031</span></div></div>
     </div>
     </div>
     <div class="today mono"><span>Today: <b>0 of 6</b> Gulf states collecting</span><span>First payouts: <b>2028</b>, our forecast</span><span>Last checked 14 December 2026</span></div>
@@ -259,9 +303,15 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <section class="sec flow" id="flow">
   <div class="in">
+    <div class="split"><div class="spt">
     <div class="kick">How the money will flow</div>
     <h2>From a hotel lobby <em>to a label's account.</em></h2>
-    <p class="lede">Businesses that play music in public pay a licence fee. A collecting society (a CMO) gathers the fees, matches them to the recordings played, and pays the people who own and performed them. International labels are paid through their own CMO or agent.</p>
+    <p class="lede">Businesses that play music in public pay a licence fee. A collecting society (a CMO) gathers the fees, matches them to the recordings played, and pays the people who own and performed them. Who shares the money depends on the country: Saudi law splits it between producers and performers, while UAE law pays producers, and any performer share there will depend on the collecting bodies' rules. International labels can join a UAE body directly, or be paid through their home CMO or agent where it has an agreement with that body. So far only SoundExchange (US) has a confirmed one.</p>
+    </div><div class="viz payviz" aria-label="Who gets paid">
+  <div class="vpt vpk"><span class="mono">Saudi Arabia</span><b>Split by law</b><div class="vsp"><i>Producer</i><i>Performer</i></div><small>Producers and performers share each payment.</small></div>
+  <div class="vpt vpu"><span class="mono">UAE</span><b>Producers, by law</b><div class="vsp"><i>Producer</i><i class="q">Performer?</i></div><small>Any performer share depends on the collecting bodies' rules.</small></div>
+  <div class="vpt vpi"><span class="mono">International labels</span><b>Join directly, or through your home CMO</b><ul><li class="ok">SoundExchange (US): agreement confirmed</li><li>Others: none confirmed yet</li></ul></div>
+</div></div>
     <svg class="flow-h" viewBox="0 0 1000 520" role="img" aria-label="Money flows from hotels, radio and TV, restaurants and retail, events and venues, and airlines to the collecting society, which pays Gulf labels and artists, Egyptian and Levant catalogue, and international labels"><path id="pi0" d="M220,70 C330,70 320,260 412,260" class="wire"/><rect x="20" y="44" width="200" height="52" rx="26" class="node"/><text x="120" y="76" text-anchor="middle" class="nt">Hotels</text><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath href="#pi0"/></animateMotion></circle><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath href="#pi0"/></animateMotion></circle><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="2.00s" repeatCount="indefinite" rotate="auto"><mpath href="#pi0"/></animateMotion></circle><path id="pi1" d="M220,165 C330,165 320,260 412,260" class="wire"/><rect x="20" y="139" width="200" height="52" rx="26" class="node"/><text x="120" y="171" text-anchor="middle" class="nt">Radio & TV</text><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="0.45s" repeatCount="indefinite" rotate="auto"><mpath href="#pi1"/></animateMotion></circle><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="1.45s" repeatCount="indefinite" rotate="auto"><mpath href="#pi1"/></animateMotion></circle><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="2.45s" repeatCount="indefinite" rotate="auto"><mpath href="#pi1"/></animateMotion></circle><path id="pi2" d="M220,260 C330,260 320,260 412,260" class="wire"/><rect x="20" y="234" width="200" height="52" rx="26" class="node"/><text x="120" y="266" text-anchor="middle" class="nt">Restaurants & retail</text><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="0.90s" repeatCount="indefinite" rotate="auto"><mpath href="#pi2"/></animateMotion></circle><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="1.90s" repeatCount="indefinite" rotate="auto"><mpath href="#pi2"/></animateMotion></circle><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="2.90s" repeatCount="indefinite" rotate="auto"><mpath href="#pi2"/></animateMotion></circle><path id="pi3" d="M220,355 C330,355 320,260 412,260" class="wire"/><rect x="20" y="329" width="200" height="52" rx="26" class="node"/><text x="120" y="361" text-anchor="middle" class="nt">Events & venues</text><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="1.35s" repeatCount="indefinite" rotate="auto"><mpath href="#pi3"/></animateMotion></circle><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="2.35s" repeatCount="indefinite" rotate="auto"><mpath href="#pi3"/></animateMotion></circle><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="3.35s" repeatCount="indefinite" rotate="auto"><mpath href="#pi3"/></animateMotion></circle><path id="pi4" d="M220,450 C330,450 320,260 412,260" class="wire"/><rect x="20" y="424" width="200" height="52" rx="26" class="node"/><text x="120" y="456" text-anchor="middle" class="nt">Airlines</text><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="1.80s" repeatCount="indefinite" rotate="auto"><mpath href="#pi4"/></animateMotion></circle><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="2.80s" repeatCount="indefinite" rotate="auto"><mpath href="#pi4"/></animateMotion></circle><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="3s" begin="3.80s" repeatCount="indefinite" rotate="auto"><mpath href="#pi4"/></animateMotion></circle><path id="po0" d="M588,260 C680,260 670,140 760,140" class="wire"/><rect x="760" y="106" width="224" height="68" rx="34" fill="#CBD665"/><text x="872" y="136" text-anchor="middle" class="rt">Gulf labels</text><text x="872" y="158" text-anchor="middle" class="rt">& artists</text><circle r="6" class="pt" fill="#CBD665"><animateMotion dur="2.4s" begin="1.40s" repeatCount="indefinite"><mpath href="#po0"/></animateMotion></circle><circle r="6" class="pt" fill="#CBD665"><animateMotion dur="2.4s" begin="2.20s" repeatCount="indefinite"><mpath href="#po0"/></animateMotion></circle><circle r="6" class="pt" fill="#CBD665"><animateMotion dur="2.4s" begin="3.00s" repeatCount="indefinite"><mpath href="#po0"/></animateMotion></circle><path id="po1" d="M588,260 C680,260 670,260 760,260" class="wire"/><rect x="760" y="226" width="224" height="68" rx="34" fill="#A0C9CB"/><text x="872" y="256" text-anchor="middle" class="rt">Egyptian & Levant</text><text x="872" y="278" text-anchor="middle" class="rt">catalogue</text><circle r="6" class="pt" fill="#A0C9CB"><animateMotion dur="2.4s" begin="1.70s" repeatCount="indefinite"><mpath href="#po1"/></animateMotion></circle><circle r="6" class="pt" fill="#A0C9CB"><animateMotion dur="2.4s" begin="2.50s" repeatCount="indefinite"><mpath href="#po1"/></animateMotion></circle><circle r="6" class="pt" fill="#A0C9CB"><animateMotion dur="2.4s" begin="3.30s" repeatCount="indefinite"><mpath href="#po1"/></animateMotion></circle><path id="po2" d="M588,260 C680,260 670,380 760,380" class="wire"/><rect x="760" y="346" width="224" height="68" rx="34" fill="#FF6037"/><text x="872" y="376" text-anchor="middle" class="rt">International</text><text x="872" y="398" text-anchor="middle" class="rt">labels</text><circle r="6" class="pt" fill="#FF6037"><animateMotion dur="2.4s" begin="2.00s" repeatCount="indefinite"><mpath href="#po2"/></animateMotion></circle><circle r="6" class="pt" fill="#FF6037"><animateMotion dur="2.4s" begin="2.80s" repeatCount="indefinite"><mpath href="#po2"/></animateMotion></circle><circle r="6" class="pt" fill="#FF6037"><animateMotion dur="2.4s" begin="3.60s" repeatCount="indefinite"><mpath href="#po2"/></animateMotion></circle><circle cx="500" cy="260" r="88" fill="none" stroke="#FF6037" stroke-width="2" class="ring"><animate attributeName="r" values="88;118" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="500" cy="260" r="88" fill="#FF6037"/><text x="500" y="250" text-anchor="middle" class="ht">Collecting</text><text x="500" y="278" text-anchor="middle" class="ht">society</text><text x="500" y="384" text-anchor="middle" class="lab">split: producer · performer</text><text x="300" y="30" text-anchor="middle" class="lab">licence fees</text><text x="690" y="30" text-anchor="middle" class="lab">royalties</text></svg>
     <svg class="flow-v" viewBox="0 0 400 760" role="img" aria-label="Money flows from businesses that play music to the collecting society, which pays Gulf labels and artists, Egyptian and Levant catalogue, and international labels"><path id="vi0" d="M70,70 C70,230 200,200 200,262" class="wire"/><rect x="12" y="30" width="116" height="40" rx="20" class="node"/><text x="70" y="55" text-anchor="middle" class="nt sm">Hotels</text><circle r="4.5" class="pt" fill="#FF6037"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite"><mpath href="#vi0"/></animateMotion></circle><circle r="4.5" class="pt" fill="#FF6037"><animateMotion dur="2.6s" begin="1.30s" repeatCount="indefinite"><mpath href="#vi0"/></animateMotion></circle><path id="vi1" d="M200,70 C200,230 200,200 200,262" class="wire"/><rect x="142" y="30" width="116" height="40" rx="20" class="node"/><text x="200" y="55" text-anchor="middle" class="nt sm">Radio & TV</text><circle r="4.5" class="pt" fill="#FF6037"><animateMotion dur="2.6s" begin="0.40s" repeatCount="indefinite"><mpath href="#vi1"/></animateMotion></circle><circle r="4.5" class="pt" fill="#FF6037"><animateMotion dur="2.6s" begin="1.70s" repeatCount="indefinite"><mpath href="#vi1"/></animateMotion></circle><path id="vi2" d="M330,70 C330,230 200,200 200,262" class="wire"/><rect x="272" y="30" width="116" height="40" rx="20" class="node"/><text x="330" y="55" text-anchor="middle" class="nt sm">Retail</text><circle r="4.5" class="pt" fill="#FF6037"><animateMotion dur="2.6s" begin="0.80s" repeatCount="indefinite"><mpath href="#vi2"/></animateMotion></circle><circle r="4.5" class="pt" fill="#FF6037"><animateMotion dur="2.6s" begin="2.10s" repeatCount="indefinite"><mpath href="#vi2"/></animateMotion></circle><path id="vi3" d="M135,138 C135,230 200,200 200,262" class="wire"/><rect x="77" y="98" width="116" height="40" rx="20" class="node"/><text x="135" y="123" text-anchor="middle" class="nt sm">Events</text><circle r="4.5" class="pt" fill="#FF6037"><animateMotion dur="2.6s" begin="1.20s" repeatCount="indefinite"><mpath href="#vi3"/></animateMotion></circle><circle r="4.5" class="pt" fill="#FF6037"><animateMotion dur="2.6s" begin="2.50s" repeatCount="indefinite"><mpath href="#vi3"/></animateMotion></circle><path id="vi4" d="M265,138 C265,230 200,200 200,262" class="wire"/><rect x="207" y="98" width="116" height="40" rx="20" class="node"/><text x="265" y="123" text-anchor="middle" class="nt sm">Airlines</text><circle r="4.5" class="pt" fill="#FF6037"><animateMotion dur="2.6s" begin="1.60s" repeatCount="indefinite"><mpath href="#vi4"/></animateMotion></circle><circle r="4.5" class="pt" fill="#FF6037"><animateMotion dur="2.6s" begin="2.90s" repeatCount="indefinite"><mpath href="#vi4"/></animateMotion></circle><circle cx="200" cy="340" r="78" fill="none" stroke="#FF6037" stroke-width="2"><animate attributeName="r" values="78;104" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="200" cy="340" r="78" fill="#FF6037"/><text x="200" y="334" text-anchor="middle" class="ht sm">Collecting</text><text x="200" y="358" text-anchor="middle" class="ht sm">society</text><path id="vo0" d="M200,418 C200,520 70,520 70,600" class="wire"/><rect x="8" y="600" width="124" height="78" rx="26" fill="#CBD665"/><text x="70" y="634" text-anchor="middle" class="rt sm">Gulf labels</text><text x="70" y="656" text-anchor="middle" class="rt sm">& artists</text><circle r="5" class="pt" fill="#CBD665"><animateMotion dur="2.2s" begin="1.20s" repeatCount="indefinite"><mpath href="#vo0"/></animateMotion></circle><circle r="5" class="pt" fill="#CBD665"><animateMotion dur="2.2s" begin="2.30s" repeatCount="indefinite"><mpath href="#vo0"/></animateMotion></circle><path id="vo1" d="M200,418 C200,520 200,520 200,600" class="wire"/><rect x="138" y="600" width="124" height="78" rx="26" fill="#A0C9CB"/><text x="200" y="634" text-anchor="middle" class="rt sm">Egyptian</text><text x="200" y="656" text-anchor="middle" class="rt sm">& Levant</text><circle r="5" class="pt" fill="#A0C9CB"><animateMotion dur="2.2s" begin="1.50s" repeatCount="indefinite"><mpath href="#vo1"/></animateMotion></circle><circle r="5" class="pt" fill="#A0C9CB"><animateMotion dur="2.2s" begin="2.60s" repeatCount="indefinite"><mpath href="#vo1"/></animateMotion></circle><path id="vo2" d="M200,418 C200,520 330,520 330,600" class="wire"/><rect x="268" y="600" width="124" height="78" rx="26" fill="#FF6037"/><text x="330" y="634" text-anchor="middle" class="rt sm">International</text><text x="330" y="656" text-anchor="middle" class="rt sm">labels</text><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="2.2s" begin="1.80s" repeatCount="indefinite"><mpath href="#vo2"/></animateMotion></circle><circle r="5" class="pt" fill="#FF6037"><animateMotion dur="2.2s" begin="2.90s" repeatCount="indefinite"><mpath href="#vo2"/></animateMotion></circle><text x="214" y="452" text-anchor="start" class="lab sm">split: producer · performer</text></svg>
     <div class="clock" aria-label="Year 1: fees are collected. Year 2: the money is paid out in four quarterly payments.">
@@ -274,9 +324,21 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <section class="sec snow" id="forecast">
   <div class="in">
+    <div class="split rev"><div class="spt">
     <div class="kick">The next five years</div>
     <h2>What we expect, <em>2027 to 2031.</em></h2>
-    <p class="lede">Each country runs its own collecting society, starts on its own date and pays a year after it collects. So the regional total is simply the two big markets added up: Saudi Arabia and the UAE, where the hotels, broadcasters, malls and financial districts are. Kuwait, Bahrain, Oman and Qatar have no collecting body or plan, so we leave them out for now.</p>
+    <p class="lede">Each country runs its own collecting society, starts on its own date and pays a year after it collects. So the regional total is simply the two big markets added up: Saudi Arabia and the UAE, where the hotels, broadcasters, malls and financial districts are. Kuwait, Bahrain, Oman and Qatar have no licensed collecting body, so we leave them out for now.</p>
+    </div><div class="viz sumviz" aria-label="Collected in 2031, our forecast: Saudi Arabia $10m plus UAE $16m equals $26m. Kuwait, Bahrain, Oman and Qatar are not counted.">
+  <div class="mono svk">Collected in 2031 · our forecast</div>
+  <div class="vsg">
+    <div class="vst vsk"><span class="mono">Saudi Arabia</span><b>$10m</b></div>
+    <div class="vst vsu"><span class="mono">UAE</span><b>$16m</b></div>
+  </div>
+  <div class="vso"><span>Kuwait</span><span>Bahrain</span><span>Oman</span><span>Qatar</span></div>
+  <div class="stot"><i>=</i><b>$26m</b><span>a year collected across the Gulf</span></div>
+  <small>Box size shows each country's share. Grey: no licensed collecting body yet, so not counted.</small>
+</div></div>
+    <p class="estn"><b>These are our own estimates.</b> No one has published a forecast of what Gulf businesses will pay for recorded music, so this is the first, and every figure here is Fourlite's, built from the public data shown under "How each number is built". The biggest swing is Saudi timing: if Saudi Arabia starts collecting a year later, in 2029, the 2031 payout falls from about $18m to $16m and the five-year total from $46m to $39m. The Saudi figures also use UAE tariff rates, which are under review.</p>
     <div class="sim rv">
       <div class="simhead">
         <div><div class="mono">Try it · when does each market start collecting?</div>
@@ -286,9 +348,9 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
       <div class="scn"><div class="srow"><span class="sname"><i style="background:#FF6037"></i>Saudi Arabia</span><div class="chips" role="group" aria-label="Saudi Arabia: year collection starts"><button type="button" data-k="ksa" data-y="0" aria-pressed="false">Off</button><button type="button" data-k="ksa" data-y="2027" aria-pressed="false">2027</button><button type="button" data-k="ksa" data-y="2028" aria-pressed="true">2028</button><button type="button" data-k="ksa" data-y="2029" aria-pressed="false">2029</button><button type="button" data-k="ksa" data-y="2030" aria-pressed="false">2030</button><button type="button" data-k="ksa" data-y="2031" aria-pressed="false">2031</button></div></div>
 <div class="srow"><span class="sname"><i style="background:#733635"></i>UAE</span><div class="chips" role="group" aria-label="UAE: year collection starts"><button type="button" data-k="uae" data-y="0" aria-pressed="false">Off</button><button type="button" data-k="uae" data-y="2027" aria-pressed="true">2027</button><button type="button" data-k="uae" data-y="2028" aria-pressed="false">2028</button><button type="button" data-k="uae" data-y="2029" aria-pressed="false">2029</button><button type="button" data-k="uae" data-y="2030" aria-pressed="false">2030</button><button type="button" data-k="uae" data-y="2031" aria-pressed="false">2031</button></div></div></div>
       <div class="readout">
-        <div><span class="mono">Collected in 2031</span><b id="r-col">$25m</b></div>
-        <div><span class="mono">Paid to labels in 2031</span><b id="r-pd" class="lm">$17m</b></div>
-        <div><span class="mono">Five-year total paid out</span><b id="r-tot">$42m</b></div>
+        <div><span class="mono">Collected in 2031 (that year only)</span><b id="r-col">$26m</b></div>
+        <div><span class="mono">Paid to labels and artists in 2031 (that year only)</span><b id="r-pd" class="lm">$18m</b></div>
+        <div><span class="mono">Paid out 2027 to 2031, all five years added</span><b id="r-tot">$46m</b></div>
       </div>
       <div class="chartbox">
         <div class="leg" id="leg"></div>
@@ -302,17 +364,18 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
     <ol class="preds">
 <li class="rv"><span class="py">2027</span><span class="pw">The UAE sets a new date and starts collecting, part-way through the year.<small>Business fees resume after the ministry's review.</small></span><span class="tag lk">Likely</span></li>
 <li class="rv"><span class="py">2027</span><span class="pw">Saudi Arabia licenses its first collecting body.<small>The final rules follow the March 2026 draft.</small></span><span class="tag ev">Even chance</span></li>
-<li class="rv"><span class="py">2028</span><span class="pw">The first Gulf payouts reach labels and artists.<small>Quarterly UAE payments of the money collected in 2027.</small></span><span class="tag lk">Likely</span></li>
-<li class="rv"><span class="py">2028</span><span class="pw">Saudi Arabia starts collecting from broadcasters and hotels.<small>The region collects about $11m in its first full year with two markets.</small></span><span class="tag ev">Even chance</span></li>
-<li class="rv"><span class="py">2029</span><span class="pw">The first Saudi payouts arrive.<small>Gulf collections pass $15m a year.</small></span><span class="tag ev">Even chance</span></li>
-<li class="rv"><span class="py">2031</span><span class="pw">About $25m a year collected, about $17m paid out.<small>Saudi Arabia about $15m, the UAE about $10m.</small></span><span class="tag cc">Central case</span></li>
+<li class="rv"><span class="py">2028</span><span class="pw">The first Gulf payouts reach labels and artists.<small>Quarterly UAE payments of the money collected in 2027. New collecting bodies often hold back their first year while they match recordings to what was played.</small></span><span class="tag ev">Even chance</span></li>
+<li class="rv"><span class="py">2028</span><span class="pw">Saudi Arabia starts collecting from broadcasters and hotels.<small>The region collects about $14m in its first year with two markets.</small></span><span class="tag ev">Even chance</span></li>
+<li class="rv"><span class="py">2029</span><span class="pw">The first Saudi payouts arrive.<small>Gulf collections near $20m a year.</small></span><span class="tag ev">Even chance</span></li>
+<li class="rv"><span class="py">2031</span><span class="pw">About $26m a year collected, about $18m paid out.<small>The UAE about $16m, Saudi Arabia about $10m. The $18m paid in 2031 is the $23m collected in 2030, after costs. The $26m collected in 2031 pays out about $20m in 2032.</small></span><span class="tag cc">Central case</span></li>
     </ol>
+    <p class="pkey">Likely: about 2 in 3. Even chance: about 1 in 2. Central case: our main forecast. All are our judgement.</p>
     <div class="eq">
       <div class="mono">How each number is built</div>
-      <div class="eqr"><b>Saudi Arabia</b><span>Broadcasters $7.6–11.3m</span><i>+</i><span>Hotels $9.7–19.4m</span><i>=</i><span>All music $17–31m</span><i>×</i><span>about ½ for recordings</span><i>=</i><span class="hi">$9–15m to start, about $15m by 2031</span></div>
-      <div class="eqr"><b>UAE</b><span>About 11m people</span><i>×</i><span>$1.2–1.4 a person (Greece, Portugal)</span><i>×</i><span>build-up: 21% in year one to 70% in year five</span><i>=</i><span class="hi">UAE about $10m by 2031</span></div>
-      <div class="eqr"><b>Paid out</b><span>Collected</span><i>−</i><span>Saudi 20% running costs (rules cap 25%)</span><i>·</i><span>UAE 10% culture fund + 15% costs</span><i>→</i><span class="hi">paid the next year, in four quarters</span></div>
-      <p class="eqn">Range for 2031: $16m to $37m collected. Low: Saudi stays at broadcasters and hotels ($9m), UAE at half the benchmark ($7m). High: Saudi adds half again from venues and events ($22m), UAE reaches the full benchmark ($15m). No public estimate of Gulf licensing income exists, so these figures are ours. Payout timing is our prediction too: no Gulf collecting society has published its rules, so we assume the model used by PPL in the UK.</p>
+      <div class="eqr"><b>UAE</b><div class="eqs"><span>Hotels $5–6.5m</span><i>+</i><span>Restaurants, cafés $5–17m</span><i>+</i><span>Shops, malls $8–22m</span><i>+</i><span>Other $4–17m</span><i>×</i><span>½ for recordings*</span><em class="eqg"><i class="eqto">=</i><span class="hi">About $16m by 2031</span></em></div><small>Each business type at the published UAE tariff, at today's count: $22–63m a year for all music. Other is radio, TV, gyms, airlines and restaurants inside hotels. *Half of it for recordings is our assumption: the UAE sells one licence for songs and recordings, and neither the split between EMRA and Music Nation nor the split between songwriters and labels is public. Where the two are licensed separately, recordings take from about a fifth (Germany) to about half (UK), so our low case uses a third. We take the middle, add 2% a year for new hotels and venues, and assume 21% of businesses sign up in the first year, rising to 70% by 2031 (our assumption; collection was paused after business pushback). Hotels pay per room but are capped at AED 25,000 each, so new hotels add less than you might expect. Concerts and festivals have no UAE rate yet, so they are left out.</small></div>
+      <div class="eqr"><b>Saudi Arabia</b><div class="eqs"><span>MBC broadcasting $7.6–11.3m</span><i>+</i><span>Hotels outside Makkah, Madinah $5–10m</span><i>×</i><span>½ for recordings*</span><em class="eqg"><i class="eqto">=</i><span class="hi">About $10m by 2031</span></em></div><small>$6–11m a year at today's count, using UAE rates because Saudi Arabia has no tariff yet. *Half for recordings is our assumption, as for the UAE. MBC's broadcast revenue covers the wider region as well as Saudi Arabia; other Saudi broadcasters (state TV and radio, Rotana) are not counted. We leave out hotels in the Makkah and Madinah regions. They hold about half of Saudi Arabia's licensed hotels and 77% of its rooms, mostly pilgrim hotels in the two holy cities, where we judge background-music licensing unlikely. The cut also removes Jeddah and Taif, so this line is on the low side. Rooms under construction (+41% by 2030) lift it. Broadcasters and licensed hotels are few and registered, so we assume half sign up in the first year and most by the third. Broadcaster rate disputes could slow this.</small></div>
+      <div class="eqr"><b>Paid out</b><div class="eqs"><span>Collected</span><i>−</i><span>Costs: Saudi 20%, UAE 25%</span><em class="eqg"><i class="eqto">→</i><span class="hi">Paid next year, quarterly</span></em></div><small>Saudi: 20% running costs (<a href="https://25h.app/2026/03/12/500-%D8%A3%D9%84%D9%81-%D8%BA%D8%B1%D8%A7%D9%85%D8%A9-%D9%8825-%D8%B3%D9%82%D9%81%D8%A7%D9%8B-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B7%D8%A7%D8%B9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%AC%D8%AF%D9%8A/" rel="noopener">draft rules cap 25%</a>). UAE: 10% to the Cultural Fund plus 15% running costs (our assumption). Running costs can go up to 25%, so the deduction could reach 35%. Money is paid the year after it is collected, in four quarterly payments.</small></div>
+      <p class="eqn">Range for 2031: $10m to $42m collected. Low: both countries at the bottom of their ranges, with a third for recordings (UAE about $5.5m, Saudi about $5m). High: the UAE at the top of its range ($24m), and Saudi adds half again from venues, events and festivals ($18m). No public estimate for recordings exists, so these figures are ours. The only earlier Gulf figure we found is Rotana's 2010 claim that the UAE could collect about $10m a year, and that was for songwriters' money from TV and radio, a different slice from ours. Payout timing is our prediction too: no Gulf collecting society has published its rules, so we assume a common pattern at established collecting societies such as PPL: paid the year after collection, in quarterly runs. Saudi Arabia works out at about a fifth of the UAE's income per person, because we count only two Saudi uses, broadcasters and hotels; restaurants, shops, venues and events would add to it once Saudi rates are set.</p>
     </div>
     </div>
   </div>
@@ -320,16 +383,18 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <section class="sec mistbg">
   <div class="in">
+    <div class="split"><div class="spt">
     <div class="kick">Where each country stands</div>
-    <h2>Two front-runners, <em>four to watch.</em></h2>
-    <p class="lede">Each dot is one step from a law on paper to money in a label's account. The UAE got within a day of collecting. Saudi Arabia has the right in law but no one yet to collect it.</p>
+    <h2>The UAE leads. <em>Saudi Arabia is the prize.</em></h2>
+    <p class="lede">Each dot is one step from a law on paper to money in a label's account. The UAE is four steps in and got within a day of collecting. Saudi Arabia is only one step in, level with Kuwait, Bahrain and Oman, but it is a different case: it is the biggest market, the right to be paid has been in force since August 2026, and draft rules for collecting bodies are already out. The other four have a law and nothing more.</p>
+    </div><figure class="viz orbw"><svg class="orb" viewBox="0 0 520 520" role="img" aria-label="Steps to payment. The closer to the centre, the closer to paying. The UAE is four steps in. Saudi Arabia, Kuwait, Bahrain and Oman are one step in. Qatar has no framework. The UAE is the biggest circle: our 2031 estimate is $16m a year, against $10m for Saudi Arabia."><circle cx="260" cy="260" r="232" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="1 5"/><circle cx="260" cy="260" r="38" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="2 4"/><circle cx="260" cy="260" r="76" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="2 4"/><circle cx="260" cy="260" r="114" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="2 4"/><circle cx="260" cy="260" r="152" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="2 4"/><circle cx="260" cy="260" r="190" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="2 4"/><text x="260" y="216" text-anchor="middle" class="ol">5 · Collecting</text><text x="260" y="178" text-anchor="middle" class="ol">4 · Tariff</text><text x="260" y="140" text-anchor="middle" class="ol">3 · Licensed body</text><text x="260" y="102" text-anchor="middle" class="ol">2 · Rules</text><text x="260" y="64" text-anchor="middle" class="ol">1 · Law</text><circle cx="260" cy="260" r="14" fill="#351E1C"/><text x="260" y="291" text-anchor="middle" class="ol b">6 · Paying</text><circle cx="81" cy="195" r="29" fill="#FF6037" stroke="#351E1C" stroke-opacity=".45"/><text x="81" y="200" text-anchor="middle" class="od" style="font-size:13px" fill="#351E1C">KSA</text><circle cx="318" cy="309" r="36" fill="#733635" stroke="#351E1C" stroke-opacity=".45"/><text x="318" y="314" text-anchor="middle" class="od" style="font-size:13px" fill="#F5F4ED">UAE</text><circle cx="180" cy="88" r="16" fill="#A0C9CB" stroke="#351E1C" stroke-opacity=".45"/><text x="180" y="91" text-anchor="middle" class="od" style="font-size:9px" fill="#351E1C">KWT</text><circle cx="355" cy="95" r="16" fill="#F5F4ED" stroke="#351E1C" stroke-opacity=".45"/><text x="355" y="99" text-anchor="middle" class="od" style="font-size:9px" fill="#351E1C">BHR</text><circle cx="114" cy="382" r="16" fill="#CBD665" stroke="#351E1C" stroke-opacity=".45"/><text x="114" y="385" text-anchor="middle" class="od" style="font-size:9px" fill="#351E1C">OMN</text><circle cx="358" cy="470" r="16" fill="#351E1C" stroke="#351E1C" stroke-opacity=".45"/><text x="358" y="474" text-anchor="middle" class="od" style="font-size:9px" fill="#F5F4ED">QAT</text><text x="81" y="242" text-anchor="middle" class="ol b">$10m by 2031</text><text x="318" y="362" text-anchor="middle" class="ol b">$16m by 2031</text></svg><figcaption>The closer to the centre, the closer to paying. Circle size: our 2031 estimate.</figcaption></figure></div>
     <div class="key mono"><span>1. Law</span><span>2. Rules</span><span>3. Licensed body</span><span>4. Tariff</span><span>5. Collecting</span><span>6. Paying</span></div>
     <div class="mosaic">
 <article class="blkc ksa rv" style="--bg:#FF6037;--fg:#351E1C">
   <div class="bc-top"><span class="mono">01 · KSA</span><span class="mono">Law in force, no collecting body</span></div>
   <div class="bc-mid"><h3>Saudi Arabia</h3><div class="score"><b>1</b><span>/6</span></div></div>
   <div class="meter" aria-label="1 of 6 stages done"><i class="dot yes" style="--i:0" title="Law: done"></i><i class="dot half" style="--i:1" title="Rules: in progress"></i><i class="dot no" style="--i:2" title="Licensed body: not yet"></i><i class="dot no" style="--i:3" title="Tariff: not yet"></i><i class="dot no" style="--i:4" title="Collecting: not yet"></i><i class="dot no" style="--i:5" title="Paying: not yet"></i></div>
-  <p>The right to be paid for recordings played in public has been law since 12 August 2026. Draft rules for collecting bodies came in March. Nothing licensed yet.</p>
+  <p>The right to be paid for recordings played in public has been law since <a href="https://gowlingwlg.com/en/insights-resources/articles/2026/saudi-arabia-copyright-law-implementing-regulations" rel="noopener">12 August 2026</a>. <a href="https://25h.app/2026/03/12/500-%D8%A3%D9%84%D9%81-%D8%BA%D8%B1%D8%A7%D9%85%D8%A9-%D9%8825-%D8%B3%D9%82%D9%81%D8%A7%D9%8B-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B7%D8%A7%D8%B9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%AC%D8%AF%D9%8A/" rel="noopener">Draft rules</a> for collecting bodies came in March 2026. Nothing licensed yet.</p>
   <div class="watch mono">Watch for → First collecting body licensed</div>
 </article>
 <article class="blkc uae rv" style="--bg:#733635;--fg:#F5F4ED">
@@ -350,7 +415,7 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
   <div class="bc-top"><span class="mono">04 · BHR</span><span class="mono">Law only</span></div>
   <div class="bc-mid"><h3>Bahrain</h3><div class="score"><b>1</b><span>/6</span></div></div>
   <div class="meter" aria-label="1 of 6 stages done"><i class="dot yes" style="--i:0" title="Law: done"></i><i class="dot no" style="--i:1" title="Rules: not yet"></i><i class="dot no" style="--i:2" title="Licensed body: not yet"></i><i class="dot no" style="--i:3" title="Tariff: not yet"></i><i class="dot no" style="--i:4" title="Collecting: not yet"></i><i class="dot no" style="--i:5" title="Paying: not yet"></i></div>
-  <p>Producers are paid for broadcast and public use, and collecting bodies must be licensed. None has been.</p>
+  <p>Producers are paid for broadcast and public use; performers get no share in law. Collecting bodies must be licensed, and none has been.</p>
   <div class="watch mono">Watch for → A licensing announcement</div>
 </article>
 <article class="blkc omn rv" style="--bg:#CBD665;--fg:#351E1C">
@@ -364,14 +429,14 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
   <div class="bc-top"><span class="mono">06 · QAT</span><span class="mono">No framework</span></div>
   <div class="bc-mid"><h3>Qatar</h3><div class="score"><b>0</b><span>/6</span></div></div>
   <div class="meter" aria-label="0 of 6 stages done"><i class="dot no" style="--i:0" title="Law: not yet"></i><i class="dot no" style="--i:1" title="Rules: not yet"></i><i class="dot no" style="--i:2" title="Licensed body: not yet"></i><i class="dot no" style="--i:3" title="Tariff: not yet"></i><i class="dot no" style="--i:4" title="Collecting: not yet"></i><i class="dot no" style="--i:5" title="Paying: not yet"></i></div>
-  <p>Treaties signed, but its own law pays nothing for recordings played on air or in public.</p>
+  <p>A member of Rome and WPPT, but its own law pays nothing for recordings played on air or in public.</p>
   <div class="watch mono">Watch for → A change to the law</div>
 </article>
 <article class="blkc egy rv">
   <div class="egy-row">
     <div><div class="mono">Outside the GCC · the music source</div><h3 style="margin-top:8px">Egypt</h3></div>
     <p>Much of what plays in Gulf hotels, malls, radio and TV is Egyptian. When Gulf collection starts, Egyptian catalogue stands to earn here.</p>
-    <p>Egypt has not joined the treaties that link recordings across borders, so in the UAE payment rests on national law and on the collecting bodies' own rules, not yet published. <b>For Egyptian labels:</b> get registered and get your rights clear before the first Gulf payouts.</p>
+    <p>Egypt is outside the Rome and WPPT treaties. In the UAE, payment rests on national law and the collecting bodies' rules, not yet published. In Saudi Arabia, Egyptian recordings may still qualify through other treaties both countries have joined; the final rules will settle it. <b>For Egyptian labels:</b> get registered and get your rights clear before the first Gulf payouts.</p>
   </div>
 </article>
     </div>
@@ -381,18 +446,20 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <section class="sec lime">
   <div class="in">
     <div class="kick">What would change our view</div>
-    <h2>Five things <em>to watch.</em></h2>
+    <h2>Seven things <em>to watch.</em></h2>
     <div class="sg">
       <div>
         <div class="sgh"><span class="arw" aria-hidden="true">↑</span><h3>Would push<br>the numbers up</h3></div>
         <ul><li class="rv"><span class="sn mono">01</span><div><b>The UAE sets a new start date.</b><small>Earlier than mid-2027 moves our numbers up.</small></div></li>
 <li class="rv"><span class="sn mono">02</span><div><b>Saudi Arabia licenses its first collecting body.</b><small>The biggest single trigger in the region. We assume 2027.</small></div></li>
-<li class="rv"><span class="sn mono">03</span><div><b>A third Gulf state moves.</b><small>Kuwait, Bahrain, Oman or Qatar collecting would add to the later years.</small></div></li></ul>
+<li class="rv"><span class="sn mono">03</span><div><b>A third Gulf state moves.</b><small>Kuwait, Bahrain, Oman or Qatar collecting would add to the later years.</small></div></li>
+<li class="rv"><span class="sn mono">04</span><div><b>Saudi Arabia charges restaurants, cafés and shops.</b><small>We count only Saudi broadcasters and hotels. In the UAE, restaurants, cafés and shops are the biggest slice of the tariff.</small></div></li>
+<li class="rv"><span class="sn mono">05</span><div><b>Rates are set for concerts and festivals.</b><small>The UAE tariff has no rate for events yet, and Saudi Arabia hosted 75,661 event days in 2025. Events are left out of our forecast, so a rate would add to it.</small></div></li></ul>
       </div>
       <div>
         <div class="sgh"><span class="arw" aria-hidden="true">↓</span><h3>Would pull<br>them down</h3></div>
-        <ul><li class="rv"><span class="sn mono">04</span><div><b>Tariffs are cut after the UAE review.</b><small>Lower rates for businesses trim every year of the forecast.</small></div></li>
-<li class="rv"><span class="sn mono">05</span><div><b>Government broadcasters are exempted.</b><small>The UAE exempts government use. A broad Saudi exemption would shrink the pool.</small></div></li></ul>
+        <ul><li class="rv"><span class="sn mono">06</span><div><b>Tariffs are cut after the UAE review.</b><small>Lower rates for businesses trim every year of the forecast.</small></div></li>
+<li class="rv"><span class="sn mono">07</span><div><b>Government broadcasters are exempted.</b><small>The UAE tariff exempts government use; whether that covers state-owned broadcasters is unclear. A broad Saudi exemption would shrink the pool.</small></div></li></ul>
       </div>
     </div>
   </div>
@@ -410,7 +477,7 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
       <div class="yc b rv"><div class="mono">For</div><h3>Gulf, Egyptian and Levant labels</h3><ol>
         <li>Find out which UAE collecting society you can join, and what it needs from you.</li>
         <li>Get your catalogue data clean now: codes, owners and who performed on each track.</li>
-        <li>Settle with your artists how the performer share will be handled.</li></ol></div>
+        <li>In Saudi Arabia, agree the performer share with your artists in writing. In the UAE, the law pays producers; any performer share will depend on the collecting bodies' rules.</li></ol></div>
     </div>
     <div class="cta"><a class="pill" href="mailto:hello@fourlite.com?subject=GCC%20CMO%20Tracker">Talk to us about your catalogue →</a></div>
   </div>
@@ -425,21 +492,27 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
       <a href="mailto:hello@fourlite.com?subject=GCC%20CMO%20Tracker%20correction"><b>Spotted something? →</b><span>This tracker is checked against public sources. Tell us if anything has moved.</span></a>
     </div>
     <details><summary>Sources for this page</summary><ul>
-<li><a href="https://www.saip.gov.sa/ar/media-center/media-library/media-center/3093" rel="noopener">SAIP: board discussion of the draft collecting-body rules, 28 Sep 2026</a></li>
-<li><a href="https://gowlingwlg.com/en/insights-resources/articles/2026/saudi-arabia-copyright-law-implementing-regulations" rel="noopener">Gowling WLG: Saudi copyright implementing regulations, 2026</a></li>
+<li><a href="https://gowlingwlg.com/en/insights-resources/articles/2026/saudi-arabia-copyright-law-implementing-regulations" rel="noopener">Gowling WLG: Saudi implementing regulations in force with the Copyright Law on 12 August 2026 (published 27 Aug 2026)</a></li>
+<li><a href="https://25h.app/2026/03/12/500-%D8%A3%D9%84%D9%81-%D8%BA%D8%B1%D8%A7%D9%85%D8%A9-%D9%8825-%D8%B3%D9%82%D9%81%D8%A7%D9%8B-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B7%D8%A7%D8%B9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%AC%D8%AF%D9%8A/" rel="noopener">25H (Arabic): SAIP draft collecting-body rules on Istitlaa, 3-year licence, deductions capped at 25%, 12 Mar 2026</a></li>
 <li><a href="https://gulfnews.com/business/markets/uae-postpones-collection-of-music-licensing-fees-from-businesses-1.500766312" rel="noopener">Gulf News: UAE postpones collection of music licensing fees, 30 Nov 2026</a></li>
 <li><a href="https://www.thenationalnews.com/news/uae/2026/11/30/uae-delays-plans-to-charge-businesses-fees-for-playing-copyrighted-music/" rel="noopener">The National: UAE delays plans to charge businesses for copyrighted music, 30 Nov 2026</a></li>
 <li><a href="https://www.musicbusinessworldwide.com/uae-based-cmo-music-nation-copyrights-management-formally-begins-operations" rel="noopener">Music Business Worldwide: Music Nation begins operations</a></li>
+<li><a href="https://musicbusinessworldwide.com/soundexchange-strikes-reciprocal-agreement-with-the-uaes-musicnation-opening-neighboring-rights-royalty-flows-in-both-markets" rel="noopener">Music Business Worldwide: SoundExchange reciprocal agreement with Music Nation, Sep 2026</a></li>
 <li><a href="https://www.dlapiper.com/en/insights/publications/2026/07/uae-introduces-new-music-licensing-regime" rel="noopener">DLA Piper: UAE introduces new music licensing regime, Jul 2026</a></li>
 <li><a href="https://www.wipo.int/wipolex/en/legislation/details/19908" rel="noopener">Kuwait Law 75/2019 (WIPO Lex)</a></li>
 <li><a href="https://www.wipo.int/wipolex/en/text/569763" rel="noopener">Bahrain Law 22/2006 (WIPO Lex)</a></li>
 <li><a href="https://www.jetro.go.jp/ext_images/world/middle_east/ip/law/oman_copyright_law_EN-2.pdf" rel="noopener">Oman Royal Decree 65/2008 (JETRO translation)</a></li>
 <li><a href="https://www.wipo.int/wipolex/en/text/129460" rel="noopener">Qatar Law 7/2002 (WIPO Lex)</a></li>
-<li><a href="https://www.wipo.int/wipolex/en/treaties/ShowResults?search_what=C&amp;treaty_id=17" rel="noopener">WIPO Lex: Rome Convention parties</a></li>
-<li><a href="https://www.wipo.int/wipolex/en/treaties/ShowResults?search_what=C&amp;treaty_id=20" rel="noopener">WIPO Lex: WPPT parties</a></li>
 <li><a href="https://www.dailynewsegypt.com/2026/08/05/egypts-public-performance-rights-debate-pits-creators-entitlements-against-industry-stability/" rel="noopener">Daily News Egypt: Egypt&#x27;s public performance rights debate, 5 Aug 2026</a></li>
-<li><a href="https://www.ifpi.org/global-music-report-2026-global-recorded-music-revenues-grow-6-4-as-record-companies-drive-innovation/" rel="noopener">IFPI Global Music Report 2026</a></li>
-<li><a href="/research/gcc-cmo/saudi/" rel="noopener">GEA (Greece) 2024 and Audiogest (Portugal) 2023 per-person benchmarks: see Saudi Arabia in depth</a></li>
+<li><a href="https://www.reedsmith.com/our-insights/blogs/viewpoints/102nr54/uae-ministry-of-economy-tourism-issues-guide-to-collective-management-of-music/" rel="noopener">Reed Smith: UAE Ministry of Economy and Tourism guide to collective management of music (tariff bands), 24 Aug 2026</a></li>
+<li><a href="https://thenationalnews.com/business/travel-and-tourism/rotana-loses-5m-a-year-in-royalties-1.567840" rel="noopener">The National: Rotana loses $5m a year in royalties (UAE potential of about $10m a year, songs), 2010</a></li>
+<li><a href="https://gulfnews.com/uae/how-much-will-uae-businesses-pay-to-play-music-from-december-fees-explained-1.500642096" rel="noopener">Gulf News: how much UAE businesses will pay to play music (fees by business type)</a></li>
+<li><a href="https://www.mediaoffice.ae/en/news/2026/february/09-02/dubais-tourism-industry-achieves-third-successive-record-breaking-year" rel="noopener">Dubai DET: hotel establishments and rooms, 2025 (via Dubai Media Office, Feb 2026)</a></li>
+<li><a href="https://www.hospitalitynet.org/news/4134637/gcc-set-to-deliver-nearly-126000-new-hotel-rooms-by-2030-taking-total-supply-to-616000-keys" rel="noopener">Cavendish Maxwell via Hospitality Net: GCC hotel pipeline to 2030 (UAE and Saudi), Sep 2026</a></li>
+<li><a href="https://cdn.mt.gov.sa/mtweb/prod/uploads/Annual_Statistical_Report_Tourism_Statistics_2025_Interactive_Version_Desktop_1_0b204b2804.pdf" rel="noopener">Saudi Ministry of Tourism: Annual Statistical Report 2025 (licensed rooms by province)</a></li>
+<li><a href="https://www.arabnews.pk/saudi-arabia/saudi-arabia-records-worlds-highest-growth-in-inbound-tourists-since-2019-says-minister-3008204" rel="noopener">Arab News: Saudi Minister of Tourism on about 200,000 rooms under construction to 2030, 27 Nov 2026</a></li>
+<li><a href="/research/gcc-cmo/saudi/" rel="noopener">Saudi broadcaster and hotel inputs (MBC Group FY2025, GASTAT Q4 2025): see Saudi Arabia in depth</a></li>
+<li>WIPO Lex country profiles (laws and treaty membership, including Rome and WPPT): <a href="https://www.wipo.int/wipolex/en/members/profile/SA" rel="noopener">Saudi Arabia</a>, <a href="https://www.wipo.int/wipolex/en/members/profile/AE" rel="noopener">UAE</a>, <a href="https://www.wipo.int/wipolex/en/members/profile/KW" rel="noopener">Kuwait</a>, <a href="https://www.wipo.int/wipolex/en/members/profile/BH" rel="noopener">Bahrain</a>, <a href="https://www.wipo.int/wipolex/en/members/profile/OM" rel="noopener">Oman</a>, <a href="https://www.wipo.int/wipolex/en/members/profile/QA" rel="noopener">Qatar</a>, <a href="https://www.wipo.int/wipolex/en/members/profile/EG" rel="noopener">Egypt</a></li>
     </ul></details>
   </div>
 </section>
@@ -465,7 +538,7 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
     step();
   })();
   (function(){
-    var D = [{"k": "ksa", "n": "Saudi Arabia", "b": "First Saudi collecting body (not yet licensed)", "c": "#FF6037", "s": 2028, "v": [5, 10, 13, 15, 16.5], "d": 0.2, "t": "Bottom-up: broadcasters and hotels, then venues and events"}, {"k": "uae", "n": "UAE", "b": "EMRA and Music Nation (split between them not public)", "c": "#733635", "s": 2027, "v": [3.0, 6.01, 8.01, 9.01, 10.01], "d": 0.25, "t": "About 11m people at the benchmark, building up"}], Y = [2027,2028,2029,2030,2031], svg = document.getElementById('sc'); if (!svg) return;
+    var D = [{"k": "ksa", "n": "Saudi Arabia", "b": "First Saudi collecting body (not yet licensed)", "c": "#FF6037", "s": 2028, "v": [4.5, 7, 9, 10, 10.5], "d": 0.2, "t": "Bottom-up: broadcasters and hotels outside Makkah and Madinah"}, {"k": "uae", "n": "UAE", "b": "EMRA and Music Nation (split between them not public)", "c": "#733635", "s": 2027, "v": [4.5, 9, 12, 14, 16], "d": 0.25, "t": "Venue by venue at the UAE tariff, building up"}], Y = [2027,2028,2029,2030,2031], svg = document.getElementById('sc'); if (!svg) return;
     var st = {}; D.forEach(function(c){ st[c.k] = c.s; });
     var prev = null;
     function model(){
